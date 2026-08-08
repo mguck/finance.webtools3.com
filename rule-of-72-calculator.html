@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free Rule of 72 calculator. Instantly estimate how long it takes to double your money at any interest rate. Compare daily, monthly, yearly doubling time. No signup.">
+<meta name="keywords" content="rule of 72 calculator, doubling time calculator, double your money, compound interest rule, how long to double money, 72 rule finance">
+<meta name="author" content="FinanceCalc Hub Team">
+<meta name="datePublished" content="2026-08-08">
+<meta name="dateModified" content="2026-08-08">
+<meta property="og:title" content="Rule of 72 Calculator: Doubling Time — Free Tool | FinanceCalc Hub">
+<meta property="og:description" content="Free Rule of 72 calculator. Instantly estimate how long it takes to double your money at any interest rate.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://finance.webtools3.com/rule-of-72-calculator.html">
+<link rel="canonical" href="https://finance.webtools3.com/rule-of-72-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%B0%3C/text%3E%3C/svg%3E">
+<title>Rule of 72 Calculator: Doubling Time — Free Tool | FinanceCalc Hub</title>
+<style>
+:root{--primary:#1e3a5f;--secondary:#2d5a87;--bg:#f8fafc;--card:#ffffff;--text:#1e293b;--muted:#64748b;--border:#e2e8f0;--success:#10b981;--danger:#ef4444}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
+a{color:var(--secondary);text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:16px 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:-0.5px;color:#fff;display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo:hover{text-decoration:none}
+nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+nav a{color:rgba(255,255,255,0.9);font-weight:500;font-size:0.95rem;transition:color 0.2s}nav a:hover{color:#fff;text-decoration:none}
+.mobile-menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:40px 0 35px;text-align:center}
+.hero h1{font-size:2.4rem;font-weight:800;margin-bottom:16px;letter-spacing:-0.5px}
+.hero p{font-size:1.15rem;opacity:0.9;max-width:700px;margin:0 auto}
+.main-content{padding:40px 0}
+.card{background:var(--card);border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,0.08),0 4px 12px rgba(0,0,0,0.05);padding:32px;margin-bottom:24px;border:1px solid var(--border)}
+.card h2{font-size:1.4rem;margin-bottom:20px;color:var(--primary);display:flex;align-items:center;gap:10px}
+.input-group{margin-bottom:20px}
+.input-group label{display:block;font-weight:600;margin-bottom:6px;color:var(--text);font-size:0.95rem}
+.input-group input{width:100%;padding:12px 14px;border:2px solid var(--border);border-radius:10px;font-size:1rem;transition:border-color 0.2s,box-shadow 0.2s;background:#fff}
+.input-group input:focus{outline:none;border-color:var(--secondary);box-shadow:0 0 0 3px rgba(45,90,135,0.1)}
+.input-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:600;cursor:pointer;transition:transform 0.15s,box-shadow 0.15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,58,95,0.25)}
+.results{background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%);border-radius:12px;padding:24px;margin-top:24px;border:1px solid #bae6fd;display:none}
+.results.active{display:block;animation:fadeIn 0.4s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:16px}
+.result-item{background:#fff;border-radius:10px;padding:16px;text-align:center;border:1px solid var(--border)}
+.result-item .label{font-size:0.85rem;color:var(--muted);margin-bottom:4px}
+.result-item .value{font-size:1.5rem;font-weight:800;color:var(--primary)}
+.disclaimer{background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:16px;margin-top:24px;font-size:0.9rem;color:#92400e}
+.disclaimer strong{display:block;margin-bottom:4px}
+.breadcrumb{font-size:0.85rem;color:var(--muted);margin-bottom:16px}
+.breadcrumb a{color:var(--muted)}.breadcrumb a:hover{color:var(--secondary)}
+.related-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.related-links a{padding:12px;background:#f8fafc;border-radius:8px;border:1px solid var(--border);text-decoration:none;color:var(--text);font-size:0.95rem;transition:background 0.2s}
+.related-links a:hover{background:#e2e8f0;text-decoration:none}
+.author-bar{font-size:0.85rem;color:var(--muted);margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;margin-bottom:32px}
+.footer-col h4{color:#fff;font-size:1rem;margin-bottom:12px}
+.footer-col a{display:block;color:rgba(255,255,255,0.7);margin-bottom:8px;font-size:0.9rem}
+.footer-col a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:20px;text-align:center;font-size:0.85rem;color:rgba(255,255,255,0.5)}
+@media(max-width:768px){.hero h1{font-size:1.8rem}.hero p{font-size:1rem}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--primary);padding:16px;flex-direction:column;gap:12px}nav.open{display:flex}.mobile-menu-btn{display:block}.input-row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="container header-inner"><a href="index.html" class="logo">💰 FinanceCalc Hub</a><button class="mobile-menu-btn" onclick="document.querySelector('nav').classList.toggle('open')">☰</button><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></nav></div></header>
+<section class="hero" style="padding:40px 0 35px"><div class="container"><h1>Rule of 72 Calculator</h1><p>The Rule of 72 is the fastest way to estimate how long it takes to double your money. Enter any interest rate and see the result instantly.</p></div></section>
+<div class="container main-content">
+<div class="breadcrumb"><a href="index.html">Home</a> › Rule of 72 Calculator</div>
+<!-- Ad placeholder hidden -->
+<div class="card">
+<h2>Calculate Doubling Time</h2>
+<div class="input-row">
+<div class="input-group"><label>Annual Interest Rate (%)</label><input type="number" id="r72-rate" value="8" min="0.1" max="100" step="0.1"></div>
+<div class="input-group"><label>Initial Investment ($)</label><input type="number" id="r72-principal" value="10000" min="0" step="1000"></div>
+</div>
+<button class="btn" onclick="calcR72()">Calculate</button>
+<div class="results" id="r72-results">
+<div class="result-grid">
+<div class="result-item"><div class="label">Years to Double (Rule of 72)</div><div class="value" id="r72-years">—</div></div>
+<div class="result-item"><div class="label">Exact Years (ln2)</div><div class="value" id="r72-exact">—</div></div>
+<div class="result-item"><div class="label">Value After Doubling</div><div class="value" id="r72-value">—</div></div>
+<div class="result-item"><div class="label">Doublings in 40 Years</div><div class="value" id="r72-doublings">—</div></div>
+</div>
+</div>
+<div class="disclaimer"><strong>⚠️ Disclaimer</strong> This calculator provides estimates for educational purposes only. Not financial advice.</div>
+<div class="author-bar">Written by the FinanceCalc Hub Team · Last updated August 2026 · <a href="about.html">About Us</a></div>
+</div>
+<!-- Ad placeholder hidden -->
+<div class="card">
+<h2>What Is the Rule of 72?</h2>
+<div style="font-size:1.05rem;line-height:1.8">
+<p>The Rule of 72 is a simple mental math shortcut: divide 72 by your annual interest rate to estimate how many years it takes to double your money. At 8% interest, 72 ÷ 8 = 9 years. The actual mathematical result is about 9.01 years — remarkably close.</p>
+<h3 style="color:var(--primary);margin-top:20px">Why 72 Works</h3>
+<p>The number 72 is chosen because it has many divisors and approximates the natural logarithm calculation well for typical interest rates (between 6% and 10%). For very high or very low rates, the approximation drifts slightly from the exact answer.</p>
+<h3 style="color:var(--primary);margin-top:20px">Real-World Examples</h3>
+<ul>
+<li><strong>High-yield savings (4%):</strong> 18 years to double</li>
+<li><strong>Stock market average (10%):</strong> 7.2 years to double</li>
+<li><strong>Credit card debt (20%):</strong> 3.6 years for the bank to double THEIR money on YOU</li>
+</ul>
+<h3 style="color:var(--primary);margin-top:20px">The Power of Multiple Doublings</h3>
+<p>If your money doubles every 7 years and you invest for 35 years, that is 5 doublings. $10,000 becomes $20,000, then $40,000, $80,000, $160,000, and finally $320,000. This is why starting early matters so much.</p>
+<h3 style="color:var(--primary);margin-top:20px">Rule of 72 for Inflation</h3>
+<p>You can also use the Rule of 72 to see how quickly inflation erodes purchasing power. At 3% inflation, prices double in about 24 years (72 ÷ 3). This is why simply keeping cash under your mattress loses value over time.</p>
+</div>
+<div class="author-bar">Written by the FinanceCalc Hub Team · Last updated August 2026 · <a href="about.html">About Us</a></div>
+</div>
+<div class="card">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<h4>How accurate is the Rule of 72? <span>+</span></h4>
+<div class="faq-answer"><p>The Rule of 72 is most accurate for interest rates between 6% and 10%. At 8%, it is off by less than 0.1 years. At very high rates (above 20%) or very low rates (below 4%), the approximation becomes less precise. For exact calculations, use the formula: ln(2) / ln(1 + r).</p></div>
+</div>
+<div class="faq-item">
+<h4>Can I use the Rule of 72 for monthly compounding? <span>+</span></h4>
+<div class="faq-answer"><p>Yes, but use the effective annual rate rather than the nominal rate. If your account compounds monthly at 8% APR, the effective annual rate is slightly higher (about 8.3%), so the doubling time is slightly shorter than 9 years.</p></div>
+</div>
+<div class="faq-item">
+<h4>Does the Rule of 72 work for halving too? <span>+</span></h4>
+<div class="faq-answer"><p>Yes. You can use it to estimate how long it takes for inflation to cut your purchasing power in half, or how long it takes for a population to halve at a given decline rate. The math works the same way in reverse.</p></div>
+</div>
+</div>
+<div class="card" style="margin-top:24px"><h2>Related Calculators</h2><div class="related-links"><a href="compound-interest-calculator.html">Compound Interest Calculator →</a><a href="investment-return-calculator.html">Investment Return Calculator →</a><a href="retirement-calculator.html">Retirement Savings Calculator →</a></div></div>
+</div>
+<footer><div class="container"><div class="footer-grid"><div class="footer-col"><h4>Tools</h4><a href="compound-interest-calculator.html">Compound Interest</a><a href="retirement-calculator.html">Retirement Savings</a><a href="debt-payoff-calculator.html">Debt Payoff</a><a href="mortgage-calculator.html">Mortgage</a><a href="loan-calculator.html">Loan Calculator</a></div><div class="footer-col"><h4>More Tools</h4><a href="investment-return-calculator.html">Investment Return</a><a href="savings-goal-calculator.html">Savings Goal</a><a href="net-worth-calculator.html">Net Worth</a><a href="401k-calculator.html">401k Calculator</a><a href="rule-of-72-calculator.html">Rule of 72</a></div><div class="footer-col"><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="about.html">About Us</a></div></div><div class="footer-bottom"><p>© 2026 FinanceCalc Hub. All calculations are estimates for educational purposes only. Not financial advice.</p><p style="margin-top:8px">Consult a qualified financial advisor before making important financial decisions.</p></div></div></footer>
+<script>
+function fmt(n){return '$'+n.toLocaleString('en-US',{maximumFractionDigits:0})}
+function calcR72(){
+  const rate=+document.getElementById('r72-rate').value||0;
+  const p=+document.getElementById('r72-principal').value||0;
+  if(rate<=0)return;
+  const years=72/rate;
+  const exact=Math.log(2)/Math.log(1+rate/100);
+  document.getElementById('r72-years').textContent=years.toFixed(1)+' years';
+  document.getElementById('r72-exact').textContent=exact.toFixed(2)+' years';
+  document.getElementById('r72-value').textContent=fmt(p*2);
+  const doublings=Math.floor(40/exact);
+  document.getElementById('r72-doublings').textContent=doublings+'x ('+fmt(p*Math.pow(2,doublings))+')';
+  document.getElementById('r72-results').classList.add('active');
+}
+window.addEventListener('load',calcR72);
+document.querySelectorAll('.faq-item h4').forEach(h=>{h.addEventListener('click',()=>{h.nextElementSibling.classList.toggle('open')});});
+</script>
+</body></html>

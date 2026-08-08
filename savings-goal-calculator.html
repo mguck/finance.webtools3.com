@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free savings goal calculator. Calculate how much to save monthly to reach your goal by a target date. Emergency fund, vacation, down payment planning. No signup.">
+<meta name="keywords" content="savings goal calculator, how much to save monthly, emergency fund calculator, down payment calculator, vacation savings calculator, savings planner, monthly savings calculator">
+<meta name="author" content="FinanceCalc Hub Team">
+<meta name="datePublished" content="2026-08-08">
+<meta name="dateModified" content="2026-08-08">
+<meta property="og:title" content="Savings Goal Calculator: Monthly Amount Needed — Free | FinanceCalc Hub">
+<meta property="og:description" content="Free savings goal calculator. Calculate how much to save monthly to reach your goal by a target date. Emergency fund, vacation, down payment planning. No signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://finance.webtools3.com/savings-goal-calculator.html">
+<meta property="og:site_name" content="FinanceCalc Hub">
+<link rel="canonical" href="https://finance.webtools3.com/savings-goal-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%B0%3C/text%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"FinanceCalc Hub","url":"https://finance.webtools3.com","description":"Free online financial calculators for retirement, loans, investments, debt payoff, and more."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Savings Goal Calculator","description":"Free savings goal calculator. Calculate how much to save monthly to reach your goal by a target date. Emergency fund, vacation, down payment planning. No signup.","tool":{"@type":"HowToTool","name":"Savings Goal Calculator"},"step":[{"@type":"HowToStep","name":"Set Your Goal","text":"Enter the total amount you want to save"},{"@type":"HowToStep","name":"Enter Current Savings","text":"Input what you already have saved"},{"@type":"HowToStep","name":"Set Timeline and Return","text":"Choose your target date and expected interest rate"},{"@type":"HowToStep","name":"View Monthly Needed","text":"See exactly how much to save each month"}]}</script>
+<title>Savings Goal Calculator: Monthly Amount Needed — Free | FinanceCalc Hub</title>
+<style>
+:root{--primary:#1e3a5f;--secondary:#2d5a87;--accent:#e8b339;--bg:#f8fafc;--card:#ffffff;--text:#1e293b;--muted:#64748b;--border:#e2e8f0;--success:#10b981;--danger:#ef4444}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
+a{color:var(--secondary);text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:16px 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:-0.5px;color:#fff;display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo:hover{text-decoration:none}
+nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+nav a{color:rgba(255,255,255,0.9);font-weight:500;font-size:0.95rem;transition:color 0.2s}nav a:hover{color:#fff;text-decoration:none}
+.mobile-menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:60px 0 50px;text-align:center}
+.hero h1{font-size:2.4rem;font-weight:800;margin-bottom:16px;letter-spacing:-0.5px}
+.hero p{font-size:1.15rem;opacity:0.9;max-width:700px;margin:0 auto}
+.main-content{padding:40px 0}
+.card{background:var(--card);border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,0.08),0 4px 12px rgba(0,0,0,0.05);padding:32px;margin-bottom:24px;border:1px solid var(--border)}
+.card h2{font-size:1.4rem;margin-bottom:20px;color:var(--primary);display:flex;align-items:center;gap:10px}
+.card h2 svg{width:24px;height:24px;flex-shrink:0}
+.input-group{margin-bottom:20px}
+.input-group label{display:block;font-weight:600;margin-bottom:6px;color:var(--text);font-size:0.95rem}
+.input-group input,.input-group select{width:100%;padding:12px 14px;border:2px solid var(--border);border-radius:10px;font-size:1rem;transition:border-color 0.2s,box-shadow 0.2s;background:#fff}
+.input-group input:focus,.input-group select:focus{outline:none;border-color:var(--secondary);box-shadow:0 0 0 3px rgba(45,90,135,0.1)}
+.input-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:600;cursor:pointer;transition:transform 0.15s,box-shadow 0.15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,58,95,0.25)}
+.btn:active{transform:translateY(0)}
+.btn-outline{background:transparent;color:var(--secondary);border:2px solid var(--secondary)}
+.btn-outline:hover{background:var(--secondary);color:#fff}
+.results{background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%);border-radius:12px;padding:24px;margin-top:24px;border:1px solid #bae6fd;display:none}
+.results.active{display:block;animation:fadeIn 0.4s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:16px}
+.result-item{background:#fff;border-radius:10px;padding:16px;text-align:center;border:1px solid var(--border)}
+.result-item .label{font-size:0.85rem;color:var(--muted);margin-bottom:4px}
+.result-item .value{font-size:1.6rem;font-weight:800;color:var(--primary)}
+.result-item .value.positive{color:var(--success)}
+.result-item .value.negative{color:var(--danger)}
+.chart-container{margin-top:20px;height:300px;position:relative}
+.disclaimer{background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:16px;margin-top:24px;font-size:0.9rem;color:#92400e}
+.disclaimer strong{display:block;margin-bottom:4px}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:24px}
+.tool-card{background:var(--card);border-radius:14px;padding:24px;border:1px solid var(--border);transition:transform 0.2s,box-shadow 0.2s;cursor:pointer;text-decoration:none;color:var(--text);display:block}
+.tool-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(0,0,0,0.1);text-decoration:none}
+.tool-card .icon{width:48px;height:48px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;margin-bottom:14px}
+.tool-card h3{font-size:1.1rem;margin-bottom:6px;color:var(--primary)}
+.tool-card p{font-size:0.9rem;color:var(--muted);line-height:1.5}
+.section-title{font-size:1.8rem;font-weight:800;color:var(--primary);margin:40px 0 20px}
+.article-content{font-size:1.05rem;line-height:1.8;color:var(--text)}
+.article-content h3{font-size:1.3rem;color:var(--primary);margin:28px 0 12px}
+.article-content p{margin-bottom:16px}
+.article-content ul,.article-content ol{margin-bottom:16px;padding-left:24px}
+.article-content li{margin-bottom:8px}
+.article-content strong{color:var(--primary)}
+.faq-item{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-item h4{font-size:1.05rem;color:var(--primary);margin-bottom:8px;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-item p{color:var(--muted);font-size:0.95rem}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.3s ease}
+.faq-answer.open{max-height:500px}
+footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;margin-bottom:32px}
+.footer-col h4{color:#fff;font-size:1rem;margin-bottom:12px}
+.footer-col a{display:block;color:rgba(255,255,255,0.7);margin-bottom:8px;font-size:0.9rem}
+.footer-col a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:20px;text-align:center;font-size:0.85rem;color:rgba(255,255,255,0.5)}
+.ad-label{font-size:0.75rem;color:var(--muted);text-align:center;margin-bottom:4px;text-transform:uppercase;letter-spacing:0.5px}
+.ad-placeholder{background:var(--bg);border:2px dashed var(--border);border-radius:10px;padding:20px;text-align:center;color:var(--muted);font-size:0.85rem;margin:24px 0;min-height:90px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.breadcrumb{font-size:0.85rem;color:var(--muted);margin-bottom:16px}
+.breadcrumb a{color:var(--muted)}.breadcrumb a:hover{color:var(--secondary)}
+.related-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.related-links a{padding:12px;background:#f8fafc;border-radius:8px;border:1px solid var(--border);text-decoration:none;color:var(--text);font-size:0.95rem;transition:background 0.2s}
+.related-links a:hover{background:#e2e8f0;text-decoration:none}
+.author-bar{font-size:0.85rem;color:var(--muted);margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+@media(max-width:768px){
+.hero h1{font-size:1.8rem}.hero p{font-size:1rem}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--primary);padding:16px;flex-direction:column;gap:12px}
+nav.open{display:flex}.mobile-menu-btn{display:block}
+.tool-grid{grid-template-columns:1fr}.result-grid{grid-template-columns:1fr}.input-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container header-inner">
+<a href="index.html" class="logo">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:32px;height:32px"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+FinanceCalc Hub
+</a>
+<button class="mobile-menu-btn" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></nav>
+</div>
+</header>
+
+<div class="hero" style="padding:40px 0 35px">
+<div class="container">
+<h1>Savings Goal Calculator</h1>
+<p>Whether you are saving for an emergency fund, a dream vacation, or a house down payment, this calculator tells you exactly how much to set aside each month to hit your target on time.</p>
+</div>
+</div>
+
+<div class="container main-content">
+<div class="breadcrumb"><a href="index.html">Home</a> › Savings Goal Calculator</div>
+
+<!-- Ad placeholder hidden -->
+
+<div class="card">
+<h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg> Your Savings Goal</h2>
+<div class="input-row">
+<div class="input-group"><label for="sg-goal">Savings Goal ($)</label><input type="number" id="sg-goal" value="20000" min="0" step="1000"></div>
+<div class="input-group"><label for="sg-current">Current Savings ($)</label><input type="number" id="sg-current" value="2000" min="0" step="100"></div>
+<div class="input-group"><label for="sg-months">Months to Goal</label><input type="number" id="sg-months" value="24" min="1" max="600" step="1"></div>
+<div class="input-group"><label for="sg-rate">Expected Annual Return (%)</label><input type="number" id="sg-rate" value="4" min="0" max="20" step="0.5"></div>
+</div>
+<button class="btn" onclick="calculateSavings()" style="margin-top:8px">Calculate Monthly Savings</button>
+
+<div class="results" id="sg-results">
+<div class="result-grid">
+<div class="result-item"><div class="label">Monthly Savings Needed</div><div class="value" id="sg-monthly">—</div></div>
+<div class="result-item"><div class="label">Total Contributions</div><div class="value" id="sg-contributions">—</div></div>
+<div class="result-item"><div class="label">Interest Earned</div><div class="value positive" id="sg-interest">—</div></div>
+<div class="result-item"><div class="label">Weekly Equivalent</div><div class="value" id="sg-weekly">—</div></div>
+</div>
+<div class="chart-container"><canvas id="sg-chart"></canvas></div>
+</div>
+<div class="disclaimer">
+<strong>⚠️ Disclaimer</strong>
+This calculator provides estimates for educational purposes only. All results are approximate and should not be considered financial, investment, tax, or legal advice. Interest rates, market conditions, and personal circumstances vary. Always consult a qualified financial advisor before making important financial decisions. Past performance does not guarantee future results.
+</div><div class="author-bar">Written by the FinanceCalc Hub Team · Last updated August 2026 · <a href="about.html">About Us</a></div>
+</div>
+
+<!-- Ad placeholder hidden -->
+
+<div class="card">
+<h2>How to Reach Any Savings Goal</h2>
+<div class="article-content">
+<p>Saving money is not about willpower — it is about systems. The most successful savers automate their contributions, reduce friction, and make saving the default rather than an afterthought.</p>
+<h3>The Emergency Fund: Your First Priority</h3>
+<p>Before saving for vacations or investments, build an emergency fund covering 3-6 months of essential expenses. This fund protects you from job loss, medical emergencies, or unexpected repairs without going into debt. Keep it in a high-yield savings account where it is accessible but separate from your checking account.</p>
+<p>For someone with $3,000 in monthly essential expenses, a 6-month emergency fund is $18,000. Saving $750 per month gets you there in 24 months. Once funded, redirect that $750 to other goals.</p>
+<h3>Automate Everything</h3>
+<p>The single most effective savings strategy is automation. Set up automatic transfers from your checking account to your savings account on payday. When saving happens before you see the money, you adapt your spending to what remains rather than trying to save what is left over at month end.</p>
+<h3>Use Separate Accounts for Separate Goals</h3>
+<p>Mental accounting is powerful. When your vacation savings and emergency fund are in the same account, it is easy to justify dipping into the emergency fund for a trip. Use separate savings accounts or "buckets" for each goal. Many online banks let you create multiple sub-accounts for free.</p>
+<h3>Common Savings Goals and Timeframes</h3>
+<ul>
+<li><strong>Emergency fund:</strong> 3-6 months of expenses. Priority: immediate.</li>
+<li><strong>Vacation:</strong> $2,000-5,000. Save $200-400/month for 12 months.</li>
+<li><strong>Car down payment:</strong> $5,000-10,000. Save $400-600/month for 12-18 months.</li>
+<li><strong>House down payment:</strong> $40,000-80,000 (10-20% of median home price). Save $800-1,500/month for 3-5 years.</li>
+<li><strong>Wedding:</strong> $20,000-35,000 average in the US. Save $800-1,200/month for 18-24 months.</li>
+</ul>
+<h3>Where to Keep Your Savings</h3>
+<p>For short-term goals (under 3 years), use high-yield savings accounts or money market accounts. Current rates range from 4-5% APY. For longer-term goals (3+ years), consider a conservative investment portfolio with some stock exposure to outpace inflation — but accept some volatility.</p>
+</div>
+<div class="author-bar">Written by the FinanceCalc Hub Team · Last updated August 2026 · <a href="about.html">About Us</a></div>
+</div>
+
+<div class="card">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<h4>How much should I have in an emergency fund? <span>+</span></h4>
+<div class="faq-answer"><p>Most experts recommend 3-6 months of essential expenses. If you have a stable job and no dependents, 3 months may suffice. If you are self-employed, have children, or work in an unstable industry, aim for 6-12 months. Calculate only essential expenses: rent/mortgage, food, utilities, insurance, minimum debt payments, and transportation.</p></div>
+</div>
+<div class="faq-item">
+<h4>Should I save or pay off debt first? <span>+</span></h4>
+<div class="faq-answer"><p>Build a small emergency fund of $1,000-2,000 first, then aggressively pay off high-interest debt (over 7% APR). Once high-interest debt is gone, build your full emergency fund, then tackle lower-rate debt while also saving for goals. Never drain your emergency fund to pay off debt — the next emergency will just put you back in debt.</p></div>
+</div>
+<div class="faq-item">
+<h4>What is the best account for short-term savings? <span>+</span></h4>
+<div class="faq-answer"><p>High-yield savings accounts (HYSA) currently offer 4-5% APY with full liquidity and FDIC insurance. Online banks like Marcus, Ally, and Capital One 360 typically offer better rates than traditional brick-and-mortar banks. For goals under 3 years, avoid the stock market — short-term volatility could mean needing the money when markets are down.</p></div>
+</div>
+<div class="faq-item">
+<h4>How do I stay motivated while saving? <span>+</span></h4>
+<div class="faq-answer"><p>Track your progress visually with a chart or thermometer. Celebrate milestones (10%, 25%, 50%). Automate contributions so you do not have to make a decision each month. And remember your "why" — keep a photo of your goal (the house, the vacation spot, the peace of mind) somewhere visible.</p></div>
+</div>
+</div>
+
+<div class="card" style="margin-top:24px"><h2>Related Calculators</h2><div class="related-links"><a href="compound-interest-calculator.html">Compound Interest Calculator →</a><a href="retirement-calculator.html">Retirement Savings Calculator →</a><a href="net-worth-calculator.html">Net Worth Calculator →</a></div></div>
+
+</div>
+
+<script>
+function formatMoney(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:0});}
+function calculateSavings(){
+  const goal=parseFloat(document.getElementById('sg-goal').value)||0;
+  const current=parseFloat(document.getElementById('sg-current').value)||0;
+  const months=parseInt(document.getElementById('sg-months').value);
+  const rate=parseFloat(document.getElementById('sg-rate').value)/100;
+  const needed=Math.max(0,goal-current);
+  const r=rate/12;
+  let monthly=0;
+  if(r===0){monthly=needed/months;}
+  else{monthly=needed*r/(Math.pow(1+r,months)-1);}
+  const totalContrib=monthly*months;
+  const finalBalance=current*Math.pow(1+r,months)+monthly*(Math.pow(1+r,months)-1)/r;
+  const interestEarned=finalBalance-current-totalContrib;
+  document.getElementById('sg-monthly').textContent=formatMoney(monthly);
+  document.getElementById('sg-contributions').textContent=formatMoney(totalContrib);
+  document.getElementById('sg-interest').textContent=formatMoney(interestEarned);
+  document.getElementById('sg-weekly').textContent=formatMoney(monthly/4.33);
+  document.getElementById('sg-results').classList.add('active');
+  drawSGChart(current,monthly,rate,months);
+}
+function drawSGChart(current,monthly,rate,months){
+  const canvas=document.getElementById('sg-chart');const ctx=canvas.getContext('2d');
+  const dpr=window.devicePixelRatio||1;const rect=canvas.getBoundingClientRect();
+  canvas.width=rect.width*dpr;canvas.height=rect.height*dpr;ctx.scale(dpr,dpr);
+  const w=rect.width,h=rect.height;ctx.clearRect(0,0,w,h);
+  const r=rate/12;
+  const labels=[];const balances=[];const contributions=[];
+  const step=Math.max(1,Math.floor(months/12));
+  for(let m=0;m<=months;m+=step){
+    labels.push('Mo '+m);
+    const bal=current*Math.pow(1+r,m)+monthly*(Math.pow(1+r,m)-1)/r;
+    balances.push(bal);contributions.push(current+monthly*m);
+  }
+  const maxVal=Math.max(...balances,1);
+  const pad={top:30,right:20,bottom:50,left:70};
+  const cw=w-pad.left-pad.right;const ch=h-pad.top-pad.bottom;
+  ctx.strokeStyle='#e2e8f0';ctx.lineWidth=1;
+  for(let i=0;i<=5;i++){const y=pad.top+ch*i/5;ctx.beginPath();ctx.moveTo(pad.left,y);ctx.lineTo(w-pad.right,y);ctx.stroke();const val=maxVal*(1-i/5);ctx.fillStyle='#64748b';ctx.font='12px sans-serif';ctx.textAlign='right';ctx.fillText('$'+(val/1000).toFixed(0)+'k',pad.left-8,y+4);}
+  const xStep=Math.ceil(labels.length/8);ctx.textAlign='center';ctx.fillStyle='#64748b';ctx.font='12px sans-serif';
+  for(let i=0;i<labels.length;i+=xStep){const x=pad.left+cw*i/(labels.length-1);ctx.fillText(labels[i].replace('Mo ',''),x,h-pad.bottom+18);}
+  ctx.fillStyle='rgba(45,90,135,0.1)';ctx.beginPath();ctx.moveTo(pad.left,pad.top+ch);
+  for(let i=0;i<labels.length;i++){const x=pad.left+cw*i/(labels.length-1);const y=pad.top+ch*(1-contributions[i]/maxVal);ctx.lineTo(x,y);}
+  ctx.lineTo(pad.left+cw,pad.top+ch);ctx.closePath();ctx.fill();
+  ctx.strokeStyle='#1e3a5f';ctx.lineWidth=3;ctx.beginPath();
+  for(let i=0;i<labels.length;i++){const x=pad.left+cw*i/(labels.length-1);const y=pad.top+ch*(1-balances[i]/maxVal);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y);}
+  ctx.stroke();
+  ctx.fillStyle='#1e3a5f';
+  for(let i=0;i<labels.length;i+=Math.max(1,Math.floor(labels.length/8))){const x=pad.left+cw*i/(labels.length-1);const y=pad.top+ch*(1-balances[i]/maxVal);ctx.beginPath();ctx.arc(x,y,4,0,Math.PI*2);ctx.fill();}
+  ctx.fillStyle='#1e3a5f';ctx.fillRect(pad.left,8,16,3);ctx.fillStyle='#1e293b';ctx.textAlign='left';ctx.font='13px sans-serif';ctx.fillText('Total Balance',pad.left+22,13);
+  ctx.fillStyle='rgba(45,90,135,0.3)';ctx.fillRect(pad.left+130,8,16,3);ctx.fillStyle='#1e293b';ctx.fillText('Contributions',pad.left+152,13);
+}
+window.addEventListener('load',calculateSavings);
+window.addEventListener('resize',()=>{if(document.getElementById('sg-results').classList.contains('active'))calculateSavings();});
+</script>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col"><h4>Tools</h4><a href="compound-interest-calculator.html">Compound Interest</a><a href="retirement-calculator.html">Retirement Savings</a><a href="debt-payoff-calculator.html">Debt Payoff</a><a href="mortgage-calculator.html">Mortgage</a><a href="loan-calculator.html">Loan Calculator</a></div>
+<div class="footer-col"><h4>More Tools</h4><a href="investment-return-calculator.html">Investment Return</a><a href="savings-goal-calculator.html">Savings Goal</a><a href="net-worth-calculator.html">Net Worth</a><a href="401k-calculator.html">401k Calculator</a><a href="rule-of-72-calculator.html">Rule of 72</a></div>
+<div class="footer-col"><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="about.html">About Us</a></div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 FinanceCalc Hub. All calculations are estimates for educational purposes only. Not financial advice.</p>
+<p style="margin-top:8px">Consult a qualified financial advisor before making important financial decisions.</p>
+</div>
+</div>
+</footer>
+<script>
+document.querySelectorAll('.faq-item h4').forEach(h=>{
+  h.addEventListener('click',()=>{h.nextElementSibling.classList.toggle('open')});
+});
+</script>
+</body></html>

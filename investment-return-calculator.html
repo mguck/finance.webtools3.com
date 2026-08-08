@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free investment return calculator. Calculate total return, CAGR, and annualized return. Compare your portfolio performance against S&P 500 and bond benchmarks. No signup.">
+<meta name="keywords" content="CAGR calculator, investment return calculator, annualized return calculator, portfolio performance calculator, ROI calculator, stock return calculator, total return calculator">
+<meta name="author" content="FinanceCalc Hub Team">
+<meta name="datePublished" content="2026-08-08">
+<meta name="dateModified" content="2026-08-08">
+<meta property="og:title" content="CAGR Calculator: Investment Return & Annualized — Free | FinanceCalc Hub">
+<meta property="og:description" content="Free investment return calculator. Calculate total return, CAGR, and annualized return. Compare your portfolio performance against S&P 500 and bond benchmarks. No signup.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://finance.webtools3.com/investment-return-calculator.html">
+<meta property="og:site_name" content="FinanceCalc Hub">
+<link rel="canonical" href="https://finance.webtools3.com/investment-return-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%B0%3C/text%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"FinanceCalc Hub","url":"https://finance.webtools3.com","description":"Free online financial calculators for retirement, loans, investments, debt payoff, and more."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Investment Return Calculator","description":"Free investment return calculator. Calculate total return, CAGR, and annualized return. Compare your portfolio performance against S&P 500 and bond benchmarks. No signup.","tool":{"@type":"HowToTool","name":"Investment Return Calculator"},"step":[{"@type":"HowToStep","name":"Enter Initial Investment","text":"Input your starting amount"},{"@type":"HowToStep","name":"Enter Final Value","text":"Input the current value of your investment"},{"@type":"HowToStep","name":"Set Holding Period","text":"Enter how many years you held the investment"},{"@type":"HowToStep","name":"Add Contributions & Dividends (Optional)","text":"Include extra deposits and dividends for complete picture"}]}</script>
+<title>CAGR Calculator: Investment Return & Annualized — Free | FinanceCalc Hub</title>
+<style>
+:root{--primary:#1e3a5f;--secondary:#2d5a87;--accent:#e8b339;--bg:#f8fafc;--card:#ffffff;--text:#1e293b;--muted:#64748b;--border:#e2e8f0;--success:#10b981;--danger:#ef4444}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
+a{color:var(--secondary);text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:16px 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:-0.5px;color:#fff;display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo:hover{text-decoration:none}
+nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+nav a{color:rgba(255,255,255,0.9);font-weight:500;font-size:0.95rem;transition:color 0.2s}nav a:hover{color:#fff;text-decoration:none}
+.mobile-menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:60px 0 50px;text-align:center}
+.hero h1{font-size:2.4rem;font-weight:800;margin-bottom:16px;letter-spacing:-0.5px}
+.hero p{font-size:1.15rem;opacity:0.9;max-width:700px;margin:0 auto}
+.main-content{padding:40px 0}
+.card{background:var(--card);border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,0.08),0 4px 12px rgba(0,0,0,0.05);padding:32px;margin-bottom:24px;border:1px solid var(--border)}
+.card h2{font-size:1.4rem;margin-bottom:20px;color:var(--primary);display:flex;align-items:center;gap:10px}
+.card h2 svg{width:24px;height:24px;flex-shrink:0}
+.input-group{margin-bottom:20px}
+.input-group label{display:block;font-weight:600;margin-bottom:6px;color:var(--text);font-size:0.95rem}
+.input-group input,.input-group select{width:100%;padding:12px 14px;border:2px solid var(--border);border-radius:10px;font-size:1rem;transition:border-color 0.2s,box-shadow 0.2s;background:#fff}
+.input-group input:focus,.input-group select:focus{outline:none;border-color:var(--secondary);box-shadow:0 0 0 3px rgba(45,90,135,0.1)}
+.input-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:600;cursor:pointer;transition:transform 0.15s,box-shadow 0.15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,58,95,0.25)}
+.btn:active{transform:translateY(0)}
+.btn-outline{background:transparent;color:var(--secondary);border:2px solid var(--secondary)}
+.btn-outline:hover{background:var(--secondary);color:#fff}
+.results{background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%);border-radius:12px;padding:24px;margin-top:24px;border:1px solid #bae6fd;display:none}
+.results.active{display:block;animation:fadeIn 0.4s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:16px}
+.result-item{background:#fff;border-radius:10px;padding:16px;text-align:center;border:1px solid var(--border)}
+.result-item .label{font-size:0.85rem;color:var(--muted);margin-bottom:4px}
+.result-item .value{font-size:1.6rem;font-weight:800;color:var(--primary)}
+.result-item .value.positive{color:var(--success)}
+.result-item .value.negative{color:var(--danger)}
+.chart-container{margin-top:20px;height:300px;position:relative}
+.disclaimer{background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:16px;margin-top:24px;font-size:0.9rem;color:#92400e}
+.disclaimer strong{display:block;margin-bottom:4px}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:24px}
+.tool-card{background:var(--card);border-radius:14px;padding:24px;border:1px solid var(--border);transition:transform 0.2s,box-shadow 0.2s;cursor:pointer;text-decoration:none;color:var(--text);display:block}
+.tool-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(0,0,0,0.1);text-decoration:none}
+.tool-card .icon{width:48px;height:48px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;margin-bottom:14px}
+.tool-card h3{font-size:1.1rem;margin-bottom:6px;color:var(--primary)}
+.tool-card p{font-size:0.9rem;color:var(--muted);line-height:1.5}
+.section-title{font-size:1.8rem;font-weight:800;color:var(--primary);margin:40px 0 20px}
+.article-content{font-size:1.05rem;line-height:1.8;color:var(--text)}
+.article-content h3{font-size:1.3rem;color:var(--primary);margin:28px 0 12px}
+.article-content p{margin-bottom:16px}
+.article-content ul,.article-content ol{margin-bottom:16px;padding-left:24px}
+.article-content li{margin-bottom:8px}
+.article-content strong{color:var(--primary)}
+.faq-item{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-item h4{font-size:1.05rem;color:var(--primary);margin-bottom:8px;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-item p{color:var(--muted);font-size:0.95rem}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.3s ease}
+.faq-answer.open{max-height:500px}
+footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;margin-bottom:32px}
+.footer-col h4{color:#fff;font-size:1rem;margin-bottom:12px}
+.footer-col a{display:block;color:rgba(255,255,255,0.7);margin-bottom:8px;font-size:0.9rem}
+.footer-col a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:20px;text-align:center;font-size:0.85rem;color:rgba(255,255,255,0.5)}
+.ad-label{font-size:0.75rem;color:var(--muted);text-align:center;margin-bottom:4px;text-transform:uppercase;letter-spacing:0.5px}
+.ad-placeholder{background:var(--bg);border:2px dashed var(--border);border-radius:10px;padding:20px;text-align:center;color:var(--muted);font-size:0.85rem;margin:24px 0;min-height:90px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.breadcrumb{font-size:0.85rem;color:var(--muted);margin-bottom:16px}
+.breadcrumb a{color:var(--muted)}.breadcrumb a:hover{color:var(--secondary)}
+.related-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.related-links a{padding:12px;background:#f8fafc;border-radius:8px;border:1px solid var(--border);text-decoration:none;color:var(--text);font-size:0.95rem;transition:background 0.2s}
+.related-links a:hover{background:#e2e8f0;text-decoration:none}
+.author-bar{font-size:0.85rem;color:var(--muted);margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+@media(max-width:768px){
+.hero h1{font-size:1.8rem}.hero p{font-size:1rem}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--primary);padding:16px;flex-direction:column;gap:12px}
+nav.open{display:flex}.mobile-menu-btn{display:block}
+.tool-grid{grid-template-columns:1fr}.result-grid{grid-template-columns:1fr}.input-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container header-inner">
+<a href="index.html" class="logo">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:32px;height:32px"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+FinanceCalc Hub
+</a>
+<button class="mobile-menu-btn" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></nav>
+</div>
+</header>
+
+<div class="hero" style="padding:40px 0 35px">
+<div class="container">
+<h1>Investment Return Calculator</h1>
+<p>Measure how your investments are really performing. Calculate total return, CAGR, and annualized return to see if you are beating the market or falling behind.</p>
+</div>
+</div>
+
+<div class="container main-content">
+<div class="breadcrumb"><a href="index.html">Home</a> › Investment Return Calculator</div>
+
+<!-- Ad placeholder hidden -->
+
+<div class="card">
+<h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline><polyline points="17 6 23 6 23 12"></polyline></svg> Investment Details</h2>
+<div class="input-row">
+<div class="input-group"><label for="inv-initial">Initial Investment ($)</label><input type="number" id="inv-initial" value="10000" min="0" step="1000"></div>
+<div class="input-group"><label for="inv-final">Final Value ($)</label><input type="number" id="inv-final" value="18500" min="0" step="100"></div>
+<div class="input-group"><label for="inv-years">Holding Period (Years)</label><input type="number" id="inv-years" value="10" min="0.1" max="100" step="0.5"></div>
+<div class="input-group"><label for="inv-contrib">Total Additional Contributions ($)</label><input type="number" id="inv-contrib" value="0" min="0" step="500"></div>
+<div class="input-group"><label for="inv-dividends">Dividends Received ($)</label><input type="number" id="inv-dividends" value="0" min="0" step="100"></div>
+</div>
+<button class="btn" onclick="calculateInvestment()" style="margin-top:8px">Calculate Returns</button>
+
+<div class="results" id="inv-results">
+<div class="result-grid">
+<div class="result-item"><div class="label">Total Return</div><div class="value positive" id="inv-total-return">—</div></div>
+<div class="result-item"><div class="label">CAGR (Annualized)</div><div class="value positive" id="inv-cagr">—</div></div>
+<div class="result-item"><div class="label">Total Profit</div><div class="value positive" id="inv-profit">—</div></div>
+<div class="result-item"><div class="label">Simple Annual Return</div><div class="value" id="inv-simple">—</div></div>
+</div>
+<div style="margin-top:20px;padding:20px;background:#f8fafc;border-radius:10px">
+<h4 style="margin-bottom:12px;color:var(--primary)">Benchmark Comparison</h4>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px">
+<div style="padding:12px;background:#fff;border-radius:8px;border:1px solid var(--border)"><div style="font-size:0.85rem;color:var(--muted)">S&P 500 Historical Avg</div><div style="font-size:1.3rem;font-weight:700;color:var(--success)">~10.0%</div></div>
+<div style="padding:12px;background:#fff;border-radius:8px;border:1px solid var(--border)"><div style="font-size:0.85rem;color:var(--muted)">US Bonds Historical Avg</div><div style="font-size:1.3rem;font-weight:700;color:var(--secondary)">~5.0%</div></div>
+<div style="padding:12px;background:#fff;border-radius:8px;border:1px solid var(--border)"><div style="font-size:0.85rem;color:var(--muted)">Inflation (Long-term Avg)</div><div style="font-size:1.3rem;font-weight:700;color:var(--danger)">~3.0%</div></div>
+<div style="padding:12px;background:#fff;border-radius:8px;border:1px solid var(--border)"><div style="font-size:0.85rem;color:var(--muted)">Your Real Return (est.)</div><div style="font-size:1.3rem;font-weight:700;color:var(--primary)" id="inv-real-return">—</div></div>
+</div>
+</div>
+<div class="chart-container"><canvas id="inv-chart"></canvas></div>
+<div id="inv-cagr-note" style="margin-top:12px;padding:12px;background:#fffbeb;border-radius:8px;border:1px solid #fcd34d;font-size:0.9rem;color:#92400e;display:none"></div>
+</div>
+<div class="disclaimer">
+<strong>⚠️ Disclaimer</strong>
+This calculator provides estimates for educational purposes only. All results are approximate and should not be considered financial, investment, tax, or legal advice. Interest rates, market conditions, and personal circumstances vary. Always consult a qualified financial advisor before making important financial decisions. Past performance does not guarantee future results.
+</div><div class="author-bar">Written by the FinanceCalc Hub Team · Last updated August 2026 · <a href="about.html">About Us</a></div>
+</div>
+
+<!-- Ad placeholder hidden -->
+
+<div class="card">
+<h2>Understanding Investment Returns</h2>
+<div class="article-content">
+<p>Knowing your investment return is essential for evaluating whether your portfolio is on track. But not all return metrics tell the same story. Understanding total return, CAGR, and real returns helps you see the full picture.</p>
+<h3>Total Return vs Annualized Return</h3>
+<p>Total return tells you how much your investment grew in absolute dollars. If you invested $10,000 and it is now worth $18,500, your total return is $8,500 or 85%. But this does not tell you how good that performance was — 85% over 2 years is excellent, but 85% over 20 years is mediocre.</p>
+<p>That is where CAGR (Compound Annual Growth Rate) comes in. CAGR smooths your return into an annual equivalent, making it easy to compare investments with different time horizons. The formula is: CAGR = (Ending Value / Beginning Value)^(1/years) - 1.</p>
+<h3>Why Real Returns Matter</h3>
+<p>A 7% annual return sounds great — until you realize inflation averaged 3% during that period. Your real return, adjusted for inflation, is only about 4%. Over long timeframes, inflation can erode half your purchasing power. Always evaluate investments in real terms, especially for retirement planning.</p>
+<h3>Common Benchmarks</h3>
+<ul>
+<li><strong>S&P 500:</strong> The broad US stock market has averaged roughly 10% annually before inflation since 1926.</li>
+<li><strong>US Aggregate Bonds:</strong> Government and corporate bonds have averaged roughly 5% annually before inflation.</li>
+<li><strong>60/40 Portfolio:</strong> A classic mix of 60% stocks and 40% bonds has historically returned about 7-8% before inflation.</li>
+</ul>
+<h3>When to Worry About Underperformance</h3>
+<p>Short-term underperformance (1-3 years) is normal and expected. Even the best fund managers underperform for stretches. However, if your portfolio consistently lags its benchmark by more than 1-2% annually over 5+ years after fees, it may be time to reevaluate your strategy or fund choices.</p>
+</div>
+<div class="author-bar">Written by the FinanceCalc Hub Team · Last updated August 2026 · <a href="about.html">About Us</a></div>
+</div>
+
+<div class="card">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<h4>What is CAGR and why is it better than average return? <span>+</span></h4>
+<div class="faq-answer"><p>CAGR (Compound Annual Growth Rate) represents the mean annual growth rate of an investment over a specified time period longer than one year. Unlike simple average return, CAGR accounts for compounding and provides a more accurate picture of consistent growth. An investment that gains 50% one year and loses 30% the next has a 10% simple average but a negative CAGR.</p></div>
+</div>
+<div class="faq-item">
+<h4>How do fees affect my returns? <span>+</span></h4>
+<div class="faq-answer"><p>Fees compound just like returns. A 1% annual fee on a $100,000 portfolio earning 7% annually costs roughly $138,000 in lost growth over 30 years. Look for low-cost index funds with expense ratios under 0.20% rather than actively managed funds charging 1% or more.</p></div>
+</div>
+<div class="faq-item">
+<h4>Should I compare my returns to the S&P 500? <span>+</span></h4>
+<div class="faq-answer"><p>Only if your portfolio has similar risk. If you hold a conservative mix of 50% stocks and 50% bonds, comparing to the S&P 500 is unfair — your portfolio is designed for less volatility, not maximum return. Compare to a benchmark with similar asset allocation, such as a target-date fund or a blended index.</p></div>
+</div>
+<div class="faq-item">
+<h4>What is a good return for a beginner investor? <span>+</span></h4>
+<div class="faq-answer"><p>For most beginners, matching the broad market through low-cost index funds is a realistic and excellent goal. Historically, this has produced roughly 7-10% annual returns before inflation. Trying to beat the market consistently is extremely difficult even for professionals.</p></div>
+</div>
+</div>
+
+<div class="card" style="margin-top:24px"><h2>Related Calculators</h2><div class="related-links"><a href="compound-interest-calculator.html">Compound Interest Calculator →</a><a href="retirement-calculator.html">Retirement Savings Calculator →</a><a href="401k-calculator.html">401k Calculator →</a></div></div>
+
+</div>
+
+<script>
+function formatMoney(n){return '$'+n.toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:0});}
+function formatPct(n){return n.toFixed(2)+'%';}
+function calculateInvestment(){
+  const initial=parseFloat(document.getElementById('inv-initial').value)||0;
+  const final=parseFloat(document.getElementById('inv-final').value)||0;
+  const years=parseFloat(document.getElementById('inv-years').value);
+  const contrib=parseFloat(document.getElementById('inv-contrib').value)||0;
+  const dividends=parseFloat(document.getElementById('inv-dividends').value)||0;
+  const totalInvested=initial+contrib;
+  const totalValue=final+dividends;
+  const profit=totalValue-totalInvested;
+  const totalReturn=totalInvested>0?(profit/totalInvested)*100:0;
+
+  // FIXED: Proper CAGR logic
+  let cagr=0;
+  let simpleAnnual=0;
+  let noteText='';
+
+  if(initial>0&&years>0){
+    if(contrib===0){
+      // Single investment: standard CAGR
+      cagr=(Math.pow(totalValue/initial,1/years)-1)*100;
+      simpleAnnual=totalReturn/years;
+    } else {
+      // Multiple contributions: CAGR based on initial only, with note
+      cagr=(Math.pow(final/initial,1/years)-1)*100;
+      simpleAnnual=totalReturn/years;
+      noteText='Note: You entered additional contributions. The CAGR shown is based on your initial investment only. For precise multi-cashflow returns, use XIRR in a spreadsheet.';
+    }
+  }
+
+  document.getElementById('inv-total-return').textContent=formatPct(totalReturn);
+  document.getElementById('inv-cagr').textContent=formatPct(cagr);
+  document.getElementById('inv-profit').textContent=formatMoney(profit);
+  document.getElementById('inv-simple').textContent=formatPct(simpleAnnual);
+  document.getElementById('inv-real-return').textContent=formatPct(cagr-3);
+
+  const noteEl=document.getElementById('inv-cagr-note');
+  if(noteText){noteEl.textContent=noteText;noteEl.style.display='block';}
+  else{noteEl.style.display='none';}
+
+  document.getElementById('inv-results').classList.add('active');
+  drawInvChart(cagr);
+}
+function drawInvChart(userCagr){
+  const canvas=document.getElementById('inv-chart');const ctx=canvas.getContext('2d');
+  const dpr=window.devicePixelRatio||1;const rect=canvas.getBoundingClientRect();
+  canvas.width=rect.width*dpr;canvas.height=rect.height*dpr;ctx.scale(dpr,dpr);
+  const w=rect.width,h=rect.height;ctx.clearRect(0,0,w,h);
+  const data=[{label:'Your Return',value:Math.max(0,userCagr),color:'#1e3a5f'},{label:'S&P 500 Avg',value:10,color:'#10b981'},{label:'Bonds Avg',value:5,color:'#2d5a87'},{label:'Inflation',value:3,color:'#ef4444'}];
+  const pad={top:40,right:20,bottom:50,left:70};
+  const cw=w-pad.left-pad.right;const ch=h-pad.top-pad.bottom;
+  const maxVal=Math.max(...data.map(d=>d.value),12);
+  ctx.strokeStyle='#e2e8f0';ctx.lineWidth=1;
+  for(let i=0;i<=5;i++){const y=pad.top+ch*i/5;ctx.beginPath();ctx.moveTo(pad.left,y);ctx.lineTo(w-pad.right,y);ctx.stroke();ctx.fillStyle='#64748b';ctx.font='12px sans-serif';ctx.textAlign='right';ctx.fillText((maxVal*(1-i/5)).toFixed(0)+'%',pad.left-8,y+4);}
+  const barW=cw/data.length*0.6;
+  data.forEach((d,i)=>{
+    const x=pad.left+cw*(i+0.5)/data.length-barW/2;
+    const bh=ch*(d.value/maxVal);
+    ctx.fillStyle=d.color;ctx.fillRect(x,pad.top+ch-bh,barW,bh);
+    ctx.fillStyle='#1e293b';ctx.textAlign='center';ctx.font='bold 13px sans-serif';ctx.fillText(d.value.toFixed(1)+'%',x+barW/2,pad.top+ch-bh-8);
+    ctx.fillStyle='#64748b';ctx.font='12px sans-serif';ctx.fillText(d.label,x+barW/2,h-pad.bottom+18);
+  });
+}
+window.addEventListener('load',calculateInvestment);
+window.addEventListener('resize',()=>{if(document.getElementById('inv-results').classList.contains('active'))calculateInvestment();});
+</script>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col"><h4>Tools</h4><a href="compound-interest-calculator.html">Compound Interest</a><a href="retirement-calculator.html">Retirement Savings</a><a href="debt-payoff-calculator.html">Debt Payoff</a><a href="mortgage-calculator.html">Mortgage</a><a href="loan-calculator.html">Loan Calculator</a></div>
+<div class="footer-col"><h4>More Tools</h4><a href="investment-return-calculator.html">Investment Return</a><a href="savings-goal-calculator.html">Savings Goal</a><a href="net-worth-calculator.html">Net Worth</a><a href="401k-calculator.html">401k Calculator</a><a href="rule-of-72-calculator.html">Rule of 72</a></div>
+<div class="footer-col"><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="about.html">About Us</a></div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 FinanceCalc Hub. All calculations are estimates for educational purposes only. Not financial advice.</p>
+<p style="margin-top:8px">Consult a qualified financial advisor before making important financial decisions.</p>
+</div>
+</div>
+</footer>
+<script>
+document.querySelectorAll('.faq-item h4').forEach(h=>{
+  h.addEventListener('click',()=>{h.nextElementSibling.classList.toggle('open')});
+});
+</script>
+</body></html>

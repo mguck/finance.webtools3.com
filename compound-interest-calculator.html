@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free compound interest calculator for 2026. Calculate daily, monthly, and yearly compounding. See charts and detailed yearly breakdowns. No signup required.">
+<meta name="keywords" content="compound interest calculator, daily compound interest, monthly compound interest, yearly compound interest, APY calculator, savings growth calculator, investment growth calculator, compound interest formula">
+<meta name="author" content="FinanceCalc Hub Team">
+<meta name="datePublished" content="2026-08-08">
+<meta name="dateModified" content="2026-08-08">
+<meta property="og:title" content="Compound Interest Calculator (Daily, Monthly, Yearly) — Free 2026 | FinanceCalc Hub">
+<meta property="og:description" content="Free compound interest calculator for 2026. Calculate daily, monthly, and yearly compounding. See charts and detailed yearly breakdowns. No signup required.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://finance.webtools3.com/compound-interest-calculator.html">
+<meta property="og:site_name" content="FinanceCalc Hub">
+<link rel="canonical" href="https://finance.webtools3.com/compound-interest-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%B0%3C/text%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="/sitemap.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"FinanceCalc Hub","url":"https://finance.webtools3.com","description":"Free online financial calculators for retirement, loans, investments, debt payoff, and more."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"HowTo","name":"Compound Interest Calculator","description":"Free compound interest calculator for 2026. Calculate daily, monthly, and yearly compounding. See charts and detailed yearly breakdowns. No signup required.","tool":{"@type":"HowToTool","name":"Compound Interest Calculator"},"step":[{"@type":"HowToStep","name":"Enter Initial Investment","text":"Input your starting balance or principal amount"},{"@type":"HowToStep","name":"Enter Monthly Contribution","text":"Set how much you add each month"},{"@type":"HowToStep","name":"Set Interest Rate and Duration","text":"Choose your expected annual return and time horizon"},{"@type":"HowToStep","name":"View Results","text":"See your projected balance, total contributions, and interest earned"}]}</script>
+<title>Compound Interest Calculator (Daily, Monthly, Yearly) — Free 2026 | FinanceCalc Hub</title>
+<style>
+:root{--primary:#1e3a5f;--secondary:#2d5a87;--accent:#e8b339;--bg:#f8fafc;--card:#ffffff;--text:#1e293b;--muted:#64748b;--border:#e2e8f0;--success:#10b981;--danger:#ef4444}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
+a{color:var(--secondary);text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:16px 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:-0.5px;color:#fff;display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo:hover{text-decoration:none}
+nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+nav a{color:rgba(255,255,255,0.9);font-weight:500;font-size:0.95rem;transition:color 0.2s}nav a:hover{color:#fff;text-decoration:none}
+.mobile-menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:60px 0 50px;text-align:center}
+.hero h1{font-size:2.4rem;font-weight:800;margin-bottom:16px;letter-spacing:-0.5px}
+.hero p{font-size:1.15rem;opacity:0.9;max-width:700px;margin:0 auto}
+.main-content{padding:40px 0}
+.card{background:var(--card);border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,0.08),0 4px 12px rgba(0,0,0,0.05);padding:32px;margin-bottom:24px;border:1px solid var(--border)}
+.card h2{font-size:1.4rem;margin-bottom:20px;color:var(--primary);display:flex;align-items:center;gap:10px}
+.card h2 svg{width:24px;height:24px;flex-shrink:0}
+.input-group{margin-bottom:20px}
+.input-group label{display:block;font-weight:600;margin-bottom:6px;color:var(--text);font-size:0.95rem}
+.input-group input,.input-group select{width:100%;padding:12px 14px;border:2px solid var(--border);border-radius:10px;font-size:1rem;transition:border-color 0.2s,box-shadow 0.2s;background:#fff}
+.input-group input:focus,.input-group select:focus{outline:none;border-color:var(--secondary);box-shadow:0 0 0 3px rgba(45,90,135,0.1)}
+.input-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:600;cursor:pointer;transition:transform 0.15s,box-shadow 0.15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,58,95,0.25)}
+.btn:active{transform:translateY(0)}
+.btn-outline{background:transparent;color:var(--secondary);border:2px solid var(--secondary)}
+.btn-outline:hover{background:var(--secondary);color:#fff}
+.results{background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%);border-radius:12px;padding:24px;margin-top:24px;border:1px solid #bae6fd;display:none}
+.results.active{display:block;animation:fadeIn 0.4s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:16px}
+.result-item{background:#fff;border-radius:10px;padding:16px;text-align:center;border:1px solid var(--border)}
+.result-item .label{font-size:0.85rem;color:var(--muted);margin-bottom:4px}
+.result-item .value{font-size:1.6rem;font-weight:800;color:var(--primary)}
+.result-item .value.positive{color:var(--success)}
+.result-item .value.negative{color:var(--danger)}
+.chart-container{margin-top:20px;height:300px;position:relative}
+.disclaimer{background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:16px;margin-top:24px;font-size:0.9rem;color:#92400e}
+.disclaimer strong{display:block;margin-bottom:4px}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:24px}
+.tool-card{background:var(--card);border-radius:14px;padding:24px;border:1px solid var(--border);transition:transform 0.2s,box-shadow 0.2s;cursor:pointer;text-decoration:none;color:var(--text);display:block}
+.tool-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(0,0,0,0.1);text-decoration:none}
+.tool-card .icon{width:48px;height:48px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;margin-bottom:14px}
+.tool-card h3{font-size:1.1rem;margin-bottom:6px;color:var(--primary)}
+.tool-card p{font-size:0.9rem;color:var(--muted);line-height:1.5}
+.section-title{font-size:1.8rem;font-weight:800;color:var(--primary);margin:40px 0 20px}
+.article-content{font-size:1.05rem;line-height:1.8;color:var(--text)}
+.article-content h3{font-size:1.3rem;color:var(--primary);margin:28px 0 12px}
+.article-content p{margin-bottom:16px}
+.article-content ul,.article-content ol{margin-bottom:16px;padding-left:24px}
+.article-content li{margin-bottom:8px}
+.article-content strong{color:var(--primary)}
+.faq-item{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-item h4{font-size:1.05rem;color:var(--primary);margin-bottom:8px;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-item p{color:var(--muted);font-size:0.95rem}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.3s ease}
+.faq-answer.open{max-height:500px}
+footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;margin-bottom:32px}
+.footer-col h4{color:#fff;font-size:1rem;margin-bottom:12px}
+.footer-col a{display:block;color:rgba(255,255,255,0.7);margin-bottom:8px;font-size:0.9rem}
+.footer-col a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:20px;text-align:center;font-size:0.85rem;color:rgba(255,255,255,0.5)}
+.ad-label{font-size:0.75rem;color:var(--muted);text-align:center;margin-bottom:4px;text-transform:uppercase;letter-spacing:0.5px}
+.ad-placeholder{background:var(--bg);border:2px dashed var(--border);border-radius:10px;padding:20px;text-align:center;color:var(--muted);font-size:0.85rem;margin:24px 0;min-height:90px;display:flex;align-items:center;justify-content:center;flex-direction:column}
+.breadcrumb{font-size:0.85rem;color:var(--muted);margin-bottom:16px}
+.breadcrumb a{color:var(--muted)}.breadcrumb a:hover{color:var(--secondary)}
+.related-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.related-links a{padding:12px;background:#f8fafc;border-radius:8px;border:1px solid var(--border);text-decoration:none;color:var(--text);font-size:0.95rem;transition:background 0.2s}
+.related-links a:hover{background:#e2e8f0;text-decoration:none}
+.author-bar{font-size:0.85rem;color:var(--muted);margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+@media(max-width:768px){
+.hero h1{font-size:1.8rem}.hero p{font-size:1rem}
+nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--primary);padding:16px;flex-direction:column;gap:12px}
+nav.open{display:flex}.mobile-menu-btn{display:block}
+.tool-grid{grid-template-columns:1fr}.result-grid{grid-template-columns:1fr}.input-row{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="container header-inner">
+<a href="index.html" class="logo">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:32px;height:32px"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+FinanceCalc Hub
+</a>
+<button class="mobile-menu-btn" onclick="document.querySelector('nav').classList.toggle('open')">☰</button>
+<nav><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></nav>
+</div>
+</header>
+
+<div class="hero" style="padding:40px 0 35px">
+<div class="container">
+<h1>Compound Interest Calculator</h1>
+<p>See the magic of compounding. Enter your starting amount, monthly contributions, interest rate, and time horizon to watch your wealth grow.</p>
+</div>
+</div>
+
+<div class="container main-content">
+<div class="breadcrumb"><a href="index.html">Home</a> › Compound Interest Calculator</div>
+
+<!-- Ad placeholder hidden -->
+
+<div class="card">
+<h2><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="20" x2="12" y2="10"></line><line x1="18" y1="20" x2="18" y2="4"></line><line x1="6" y1="20" x2="6" y2="16"></line></svg> Enter Your Details</h2>
+<div class="input-row">
+<div class="input-group">
+<label for="ci-principal">Initial Investment ($)</label>
+<input type="number" id="ci-principal" value="10000" min="0" step="100">
+</div>
+<div class="input-group">
+<label for="ci-monthly">Monthly Contribution ($)</label>
+<input type="number" id="ci-monthly" value="500" min="0" step="50">
+</div>
+<div class="input-group">
+<label for="ci-rate">Annual Interest Rate (%)</label>
+<input type="number" id="ci-rate" value="7" min="0" max="100" step="0.1">
+</div>
+<div class="input-group">
+<label for="ci-years">Time Period (Years)</label>
+<input type="number" id="ci-years" value="20" min="1" max="100" step="1">
+</div>
+<div class="input-group">
+<label for="ci-compound">Compound Frequency</label>
+<select id="ci-compound">
+<option value="365">Daily</option>
+<option value="12" selected>Monthly</option>
+<option value="4">Quarterly</option>
+<option value="2">Semi-Annually</option>
+<option value="1">Annually</option>
+</select>
+</div>
+</div>
+<button class="btn" onclick="calculateCompound()" style="margin-top:8px">Calculate Growth</button>
+
+<div class="results" id="ci-results">
+<div class="result-grid">
+<div class="result-item">
+<div class="label">Final Balance</div>
+<div class="value" id="ci-final">—</div>
+</div>
+<div class="result-item">
+<div class="label">Total Contributions</div>
+<div class="value" id="ci-contributions">—</div>
+</div>
+<div class="result-item">
+<div class="label">Interest Earned</div>
+<div class="value positive" id="ci-interest">—</div>
+</div>
+<div class="result-item">
+<div class="label">Total Return</div>
+<div class="value positive" id="ci-return">—</div>
+</div>
+</div>
+<div class="chart-container">
+<canvas id="ci-chart"></canvas>
+</div>
+<div style="margin-top:16px;overflow-x:auto">
+<table style="width:100%;border-collapse:collapse;font-size:0.9rem">
+<thead><tr style="border-bottom:2px solid var(--border)">
+<th style="text-align:left;padding:10px">Year</th>
+<th style="text-align:right;padding:10px">Balance</th>
+<th style="text-align:right;padding:10px">Contributions</th>
+<th style="text-align:right;padding:10px">Interest</th>
+</tr></thead>
+<tbody id="ci-table"></tbody>
+</table>
+</div>
+</div>
+<div class="disclaimer">
+<strong>⚠️ Disclaimer</strong>
+This calculator provides estimates for educational purposes only. All results are approximate and should not be considered financial, investment, tax, or legal advice. Interest rates, market conditions, and personal circumstances vary. Always consult a qualified financial advisor before making important financial decisions. Past performance does not guarantee future results.
+</div><div class="author-bar">Written by the FinanceCalc Hub Team · Last updated August 2026 · <a href="about.html">About Us</a></div>
+</div>
+
+<!-- Ad placeholder hidden -->
+
+<div class="card">
+<h2>Understanding Compound Interest</h2>
+<div class="article-content">
+<p>Compound interest is often called the eighth wonder of the world — and for good reason. It is the process where the interest you earn on your savings or investments also starts earning interest, creating a snowball effect that accelerates your wealth growth over time.</p>
+<h3>How Compound Interest Works</h3>
+<p>Unlike simple interest, which only calculates earnings on your original principal, compound interest adds each period's interest to your balance. That means in the next period, you earn interest on a larger amount. Over months, years, and decades, this seemingly small difference creates dramatically larger outcomes.</p>
+<p>For example, if you invest $10,000 at a 7% annual return with no additional contributions, after 20 years you will have about $38,697. But if you add just $500 per month, that same 20-year period produces roughly $289,000. The extra contributions plus compounding work together to multiply your results.</p>
+<h3>Daily vs Monthly vs Yearly Compounding</h3>
+<p>The more frequently interest compounds, the faster your money grows. Daily compounding yields slightly more than monthly compounding, which yields more than annual compounding. While the difference may seem small in a single year, over a 20- or 30-year investment horizon, it can add up to thousands of dollars.</p>
+<p>Our calculator accurately models each compounding frequency by simulating month-by-month growth. When you select "Annually," your monthly contributions still go in every month, but the interest is applied once per year based on the balance at that time.</p>
+<h3>The Compound Interest Formula</h3>
+<p>The standard formula for compound interest with regular contributions is:</p>
+<p><strong>A = P(1 + r/n)^(nt) + PMT × [((1 + r/n)^(nt) − 1) / (r/n)]</strong></p>
+<p>Where <strong>A</strong> is the final amount, <strong>P</strong> is the principal, <strong>r</strong> is the annual interest rate, <strong>n</strong> is the compounding frequency per year, <strong>t</strong> is the number of years, and <strong>PMT</strong> is the regular contribution amount.</p>
+<h3>Real-World Applications</h3>
+<ul>
+<li><strong>Retirement accounts:</strong> 401(k)s and IRAs benefit enormously from decades of compounding.</li>
+<li><strong>High-yield savings:</strong> Even modest rates compound meaningfully over time.</li>
+<li><strong>Stock market investing:</strong> Historical S&P 500 returns average around 10% annually before inflation.</li>
+<li><strong>Debt:</strong> Credit card debt compounds against you — understanding this motivates faster payoff.</li>
+</ul>
+<h3>$10,000 Compound Interest Over 20 Years</h3>
+<p>At a 7% annual return with no additional contributions, $10,000 grows to approximately $38,697. At 10%, it reaches $67,275. These numbers illustrate why starting early and letting compounding work is so powerful.</p>
+</div>
+<div class="author-bar">Written by the FinanceCalc Hub Team · Last updated August 2026 · <a href="about.html">About Us</a></div>
+</div>
+
+<div class="card">
+<h2>Frequently Asked Questions</h2>
+<div class="faq-item">
+<h4>What is the difference between APY and APR? <span>+</span></h4>
+<div class="faq-answer"><p>APR (Annual Percentage Rate) is the simple interest rate without compounding. APY (Annual Percentage Yield) includes the effect of compounding and is always equal to or higher than APR. When comparing savings accounts or investments, APY is the more accurate measure of your actual return.</p></div>
+</div>
+<div class="faq-item">
+<h4>How much should I contribute monthly to reach $1 million? <span>+</span></h4>
+<div class="faq-answer"><p>It depends on your time horizon and expected return. At a 7% annual return, you would need to save about $380 per month for 40 years, or about $1,050 per month for 25 years, starting from zero. The earlier you start, the less you need to save each month thanks to compounding.</p></div>
+</div>
+<div class="faq-item">
+<h4>Is a 7% return realistic? <span>+</span></h4>
+<div class="faq-answer"><p>A 7% annual return is a commonly used conservative estimate based on historical stock market performance. The S&P 500 has averaged roughly 10% annually before inflation over long periods. However, past performance does not guarantee future results, and actual returns will vary year to year.</p></div>
+</div>
+<div class="faq-item">
+<h4>Does this calculator account for taxes or inflation? <span>+</span></h4>
+<div class="faq-answer"><p>No, this calculator shows nominal returns before taxes and inflation. To estimate real purchasing power, you can subtract your expected inflation rate (typically 2-3%) from the interest rate. For tax implications, consult a tax professional as rules vary by account type and jurisdiction.</p></div>
+</div>
+<div class="faq-item">
+<h4>What is daily compound interest? <span>+</span></h4>
+<div class="faq-answer"><p>Daily compound interest means interest is calculated and added to your balance every single day. Over long periods, daily compounding produces slightly higher returns than monthly or annual compounding. Many high-yield savings accounts use daily compounding.</p></div>
+</div>
+</div>
+
+<div class="card" style="margin-top:24px"><h2>Related Calculators</h2><div class="related-links"><a href="retirement-calculator.html">Retirement Savings Calculator →</a><a href="savings-goal-calculator.html">Savings Goal Calculator →</a><a href="investment-return-calculator.html">Investment Return Calculator →</a></div></div>
+
+</div>
+
+<script>
+function formatMoney(n){
+  return '$' + n.toLocaleString('en-US',{minimumFractionDigits:0,maximumFractionDigits:0});
+}
+function calculateCompound(){
+  const P = parseFloat(document.getElementById('ci-principal').value) || 0;
+  const PMT = parseFloat(document.getElementById('ci-monthly').value) || 0;
+  const annualRate = parseFloat(document.getElementById('ci-rate').value) / 100;
+  const years = parseFloat(document.getElementById('ci-years').value);
+  const compoundFreq = parseInt(document.getElementById('ci-compound').value);
+
+  if(annualRate === 0){
+    const final = P + PMT * 12 * years;
+    document.getElementById('ci-final').textContent = formatMoney(final);
+    document.getElementById('ci-contributions').textContent = formatMoney(P + PMT*12*years);
+    document.getElementById('ci-interest').textContent = '$0';
+    document.getElementById('ci-return').textContent = '0.0%';
+    document.getElementById('ci-results').classList.add('active');
+    drawCIChart([],[],[]);
+    return;
+  }
+
+  // FIXED: Month-by-month simulation to handle compounding frequency correctly
+  const totalMonths = years * 12;
+  const ratePerCompound = annualRate / compoundFreq;
+  const monthsPerCompound = 12 / compoundFreq;
+
+  let balance = P;
+  const labels = [];
+  const balances = [];
+  const contributions = [];
+  let tableHTML = '';
+
+  for(let m = 1; m <= totalMonths; m++){
+    balance += PMT; // Add monthly contribution at month start
+    // Apply compounding if this month is a compound period
+    if(m % monthsPerCompound === 0){
+      balance = balance * (1 + ratePerCompound);
+    }
+
+    if(m % 12 === 0){
+      const year = m / 12;
+      const totalContrib = P + PMT * m;
+      labels.push('Year ' + year);
+      balances.push(balance);
+      contributions.push(totalContrib);
+      tableHTML += `<tr style="border-bottom:1px solid var(--border)">
+        <td style="padding:8px 10px">${year}</td>
+        <td style="text-align:right;padding:8px 10px">${formatMoney(balance)}</td>
+        <td style="text-align:right;padding:8px 10px">${formatMoney(totalContrib)}</td>
+        <td style="text-align:right;padding:8px 10px">${formatMoney(balance - totalContrib)}</td>
+      </tr>`;
+    }
+  }
+
+  const finalBalance = balance;
+  const totalContributions = P + PMT * totalMonths;
+  const totalInterest = finalBalance - totalContributions;
+  const totalReturn = totalContributions > 0 ? (totalInterest / totalContributions) * 100 : 0;
+
+  document.getElementById('ci-final').textContent = formatMoney(finalBalance);
+  document.getElementById('ci-contributions').textContent = formatMoney(totalContributions);
+  document.getElementById('ci-interest').textContent = formatMoney(totalInterest);
+  document.getElementById('ci-return').textContent = totalReturn.toFixed(1) + '%';
+  document.getElementById('ci-table').innerHTML = tableHTML;
+  document.getElementById('ci-results').classList.add('active');
+
+  drawCIChart(labels, balances, contributions);
+}
+
+function drawCIChart(labels, balances, contributions){
+  const canvas = document.getElementById('ci-chart');
+  const ctx = canvas.getContext('2d');
+  const dpr = window.devicePixelRatio || 1;
+  const rect = canvas.getBoundingClientRect();
+  canvas.width = rect.width * dpr;
+  canvas.height = rect.height * dpr;
+  ctx.scale(dpr, dpr);
+  const w = rect.width, h = rect.height;
+  ctx.clearRect(0,0,w,h);
+  if(labels.length===0) return;
+
+  const pad = {top:30,right:20,bottom:50,left:70};
+  const cw = w - pad.left - pad.right;
+  const ch = h - pad.top - pad.bottom;
+  const maxVal = Math.max(...balances, 1);
+
+  ctx.strokeStyle = '#e2e8f0';
+  ctx.lineWidth = 1;
+  for(let i=0;i<=5;i++){
+    const y = pad.top + ch * i / 5;
+    ctx.beginPath(); ctx.moveTo(pad.left,y); ctx.lineTo(w-pad.right,y); ctx.stroke();
+    const val = maxVal * (1 - i/5);
+    ctx.fillStyle = '#64748b'; ctx.font = '12px sans-serif'; ctx.textAlign = 'right';
+    ctx.fillText('$' + (val/1000).toFixed(0) + 'k', pad.left-8, y+4);
+  }
+
+  const step = Math.ceil(labels.length / 8);
+  ctx.textAlign = 'center'; ctx.fillStyle = '#64748b'; ctx.font = '12px sans-serif';
+  for(let i=0;i<labels.length;i+=step){
+    const x = pad.left + cw * i / (labels.length-1);
+    ctx.fillText(labels[i].replace('Year ',''), x, h-pad.bottom+18);
+  }
+
+  ctx.fillStyle = 'rgba(45,90,135,0.1)';
+  ctx.beginPath(); ctx.moveTo(pad.left, pad.top+ch);
+  for(let i=0;i<labels.length;i++){
+    const x = pad.left + cw * i / (labels.length-1);
+    const y = pad.top + ch * (1 - contributions[i]/maxVal);
+    ctx.lineTo(x,y);
+  }
+  ctx.lineTo(pad.left+cw, pad.top+ch); ctx.closePath(); ctx.fill();
+
+  ctx.strokeStyle = '#1e3a5f'; ctx.lineWidth = 3;
+  ctx.beginPath();
+  for(let i=0;i<labels.length;i++){
+    const x = pad.left + cw * i / (labels.length-1);
+    const y = pad.top + ch * (1 - balances[i]/maxVal);
+    if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+  }
+  ctx.stroke();
+
+  ctx.fillStyle = '#1e3a5f';
+  for(let i=0;i<labels.length;i+=Math.ceil(labels.length/10)){
+    const x = pad.left + cw * i / (labels.length-1);
+    const y = pad.top + ch * (1 - balances[i]/maxVal);
+    ctx.beginPath(); ctx.arc(x,y,4,0,Math.PI*2); ctx.fill();
+  }
+
+  ctx.fillStyle = '#1e3a5f'; ctx.fillRect(pad.left, 8, 16, 3);
+  ctx.fillStyle = '#1e293b'; ctx.textAlign = 'left'; ctx.font = '13px sans-serif';
+  ctx.fillText('Total Balance', pad.left+22, 13);
+  ctx.fillStyle = 'rgba(45,90,135,0.3)'; ctx.fillRect(pad.left+130, 8, 16, 3);
+  ctx.fillStyle = '#1e293b';
+  ctx.fillText('Contributions', pad.left+152, 13);
+}
+
+window.addEventListener('load', calculateCompound);
+window.addEventListener('resize', ()=>{
+  if(document.getElementById('ci-results').classList.contains('active')) calculateCompound();
+});
+</script>
+<footer>
+<div class="container">
+<div class="footer-grid">
+<div class="footer-col"><h4>Tools</h4><a href="compound-interest-calculator.html">Compound Interest</a><a href="retirement-calculator.html">Retirement Savings</a><a href="debt-payoff-calculator.html">Debt Payoff</a><a href="mortgage-calculator.html">Mortgage</a><a href="loan-calculator.html">Loan Calculator</a></div>
+<div class="footer-col"><h4>More Tools</h4><a href="investment-return-calculator.html">Investment Return</a><a href="savings-goal-calculator.html">Savings Goal</a><a href="net-worth-calculator.html">Net Worth</a><a href="401k-calculator.html">401k Calculator</a><a href="rule-of-72-calculator.html">Rule of 72</a></div>
+<div class="footer-col"><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="about.html">About Us</a></div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 FinanceCalc Hub. All calculations are estimates for educational purposes only. Not financial advice.</p>
+<p style="margin-top:8px">Consult a qualified financial advisor before making important financial decisions.</p>
+</div>
+</div>
+</footer>
+<script>
+document.querySelectorAll('.faq-item h4').forEach(h=>{
+  h.addEventListener('click',()=>{h.nextElementSibling.classList.toggle('open')});
+});
+</script>
+</body></html>

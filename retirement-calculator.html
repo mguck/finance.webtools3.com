@@ -254,7 +254,7 @@ function calculateRetirement(){
   if(neededSavings>0){
     const futureCurrent=current*Math.pow(1+rate,years);
     if(neededSavings>futureCurrent){
-      monthlyNeeded=(neededSavings-futureCurrent)*r/(Math.pow(1+r,12*years)-1);
+      monthlyNeeded=(neededSavings-futureCurrent)*r/((Math.pow(1+r,12*years)-1)*(1+r));
     }
   }
   document.getElementById('ret-projected').textContent=formatMoney(finalBalance);

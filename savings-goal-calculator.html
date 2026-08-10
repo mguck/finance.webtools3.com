@@ -210,7 +210,7 @@ function calculateSavings(){
   const current=parseFloat(document.getElementById('sg-current').value)||0;
   const months=parseInt(document.getElementById('sg-months').value);
   const rate=parseFloat(document.getElementById('sg-rate').value)/100;
-  const needed=Math.max(0,goal-current);
+  const needed = Math.max(0, goal - current * Math.pow(1 + r, months));;
   const r=rate/12;
   let monthly=0;
   if(r===0){monthly=needed/months;}

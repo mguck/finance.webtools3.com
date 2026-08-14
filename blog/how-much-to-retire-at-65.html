@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#1e3a5f">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="How much you actually need to retire at 65. Real numbers using the 4% rule, Social Security, and expenses most people forget.">
 <meta name="keywords" content="how much to retire at 65, retirement savings goal, 4% rule retirement">
@@ -51,7 +52,17 @@ th,td{padding:10px;border-bottom:1px solid var(--border);text-align:left}
 th{background:#f8fafc;font-weight:600;color:var(--primary)}
 footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:30px 0 20px;margin-top:40px;text-align:center;font-size:0.85rem}
 @media(max-width:600px){.article{padding:24px}.hero h1{font-size:1.5rem}}
+
+/* Mobile touch targets */
+.faq-item h4{padding:12px 0;min-height:44px;display:flex;align-items:center}
+.btn-outline{padding:10px 18px;min-height:44px}
+@media(max-width:768px){.btn,.btn-outline{padding:16px 24px;min-height:48px;font-size:1.05rem}}
+
+/* Responsive tables */
+@media(max-width:600px){table{font-size:0.85rem}th,td{padding:6px}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is $1 million enough to retire at 65?", "acceptedAnswer": {"@type": "Answer", "text": "Depends on your expenses. At 4%, $1 million generates $40,000/year. Add $25,000 from Social Security and you"re at $65,000. Fine for many people in lower-cost areas with a paid-off house. Tight in San Francisco or New York."}}, {"@type": "Question", "name": "Should I count my home equity?", "acceptedAnswer": {"@type": "Answer", "text": "It"s part of your net worth but not your liquid retirement income — you can"t easily spend it without selling or a reverse mortgage. Some planners count it as a backup reserve. If you plan to downsize, factor in expected proceeds."}}, {"@type": "Question", "name": "What if the market crashes right after I retire?", "acceptedAnswer": {"@type": "Answer", "text": "That\"s "sequence of returns risk" — one of the biggest threats. If a crash hits in your first 5 years, your portfolio may never recover. Mitigation: keep 2-3 years of expenses in cash/bonds, reduce withdrawals during downturns, or buy a single-premium immediate annuity for guaranteed income."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://finance.webtools3.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://finance.webtools3.com/about.html"}, {"@type": "ListItem", "position": 3, "name": "Home", "item": "https://finance.webtools3.com/index.html"}]}</script>
 </head>
 <body>
 <header><div class="container"><a href="../index.html" class="logo">💰 FinanceCalc Hub</a><nav><a href="../index.html">Home</a><a href="../about.html">About</a></nav></div></header>
@@ -170,6 +181,6 @@ footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:30px 0 20px
 </div>
 </div>
 </div>
-<footer><div class="container"><p>© 2026 FinanceCalc Hub. All content is for educational purposes only. Not financial advice.</p></div></footer>
+<footer><div class="container"><div class="footer-col"><h4>Guides</h4><a href="15-vs-30-year-mortgage.html">15 vs 30 Year Mortgage</a><a href="401k-limits-2026.html">401k Limits 2026</a><a href="10000-dollars-20-years.html">$10K in 20 Years</a><a href="credit-card-minimum-payment-trap.html">Minimum Payment Trap</a><a href="debt-snowball-vs-avalanche.html">Snowball vs Avalanche</a><a href="how-much-to-retire-at-65.html">Retire at 65</a><a href="where-to-park-cash-2026.html">Where to Park Cash 2026</a><a href="raise-vs-inflation-2026.html">Raise vs Inflation</a><a href="side-hustle-tax-reality.html">Side Hustle Tax Reality</a></div><p>© 2026 FinanceCalc Hub. All content is for educational purposes only. Not financial advice.</p></div></footer>
 <script>document.querySelectorAll('.faq-item h4').forEach(h=>{h.addEventListener('click',()=>{h.nextElementSibling.classList.toggle('open')});});</script>
 </body></html>

@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="theme-color" content="#1e3a5f">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Free rent vs buy calculator. Compare total cost of renting versus buying a home over any time period. Includes closing costs, maintenance, and appreciation.">
+<meta name="keywords" content="rent vs buy calculator, should I rent or buy, renting vs buying house, rent or buy home">
+<meta name="author" content="FinanceCalc Hub Team">
+<meta name="datePublished" content="2026-08-13">
+<meta name="dateModified" content="2026-08-13">
+<meta property="og:title" content="Rent vs Buy Calculator — Which Saves More? | FinanceCalc Hub">
+<meta property="og:description" content="Free rent vs buy calculator. Compare total cost of renting versus buying a home over any time period. Includes closing costs, maintenance, and appreciation.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://finance.webtools3.com/rent-vs-buy-calculator.html">
+<link rel="canonical" href="https://finance.webtools3.com/rent-vs-buy-calculator.html">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%B0%3C/text%3E%3C/svg%3E">
+<title>Rent vs Buy Calculator — Which Saves More? | FinanceCalc Hub</title>
+<style>
+:root{--primary:#1e3a5f;--secondary:#2d5a87;--accent:#e8b339;--bg:#f8fafc;--card:#ffffff;--text:#1e293b;--muted:#64748b;--border:#e2e8f0;--success:#10b981;--danger:#ef4444}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;min-height:100vh}
+a{color:var(--secondary);text-decoration:none}a:hover{text-decoration:underline}
+.container{max-width:1200px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:16px 0;position:sticky;top:0;z-index:100;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+.header-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:1.5rem;font-weight:800;letter-spacing:-0.5px;color:#fff;display:flex;align-items:center;gap:8px;text-decoration:none}
+.logo:hover{text-decoration:none}
+nav{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+nav a{color:rgba(255,255,255,0.9);font-weight:500;font-size:0.95rem;transition:color 0.2s}nav a:hover{color:#fff;text-decoration:none}
+.mobile-menu-btn{display:none;background:none;border:none;color:#fff;font-size:1.5rem;cursor:pointer}
+.hero{background:linear-gradient(135deg,var(--primary) 0%,var(--secondary) 100%);color:#fff;padding:40px 0 35px;text-align:center}
+.hero h1{font-size:2.4rem;font-weight:800;margin-bottom:16px;letter-spacing:-0.5px}
+.hero p{font-size:1.15rem;opacity:0.9;max-width:700px;margin:0 auto}
+.main-content{padding:40px 0}
+.card{background:var(--card);border-radius:16px;box-shadow:0 1px 3px rgba(0,0,0,0.08),0 4px 12px rgba(0,0,0,0.05);padding:32px;margin-bottom:24px;border:1px solid var(--border)}
+.card h2{font-size:1.4rem;margin-bottom:20px;color:var(--primary);display:flex;align-items:center;gap:10px}
+.input-group{margin-bottom:20px}
+.input-group label{display:block;font-weight:600;margin-bottom:6px;color:var(--text);font-size:0.95rem}
+.input-group input,.input-group select{width:100%;padding:12px 14px;border:2px solid var(--border);border-radius:10px;font-size:1rem;transition:border-color 0.2s,box-shadow 0.2s;background:#fff}
+.input-group input:focus,.input-group select:focus{outline:none;border-color:var(--secondary);box-shadow:0 0 0 3px rgba(45,90,135,0.1)}
+.input-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 28px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);color:#fff;border:none;border-radius:10px;font-size:1rem;font-weight:600;cursor:pointer;transition:transform 0.15s,box-shadow 0.15s}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 20px rgba(30,58,95,0.25)}
+.btn:active{transform:translateY(0)}
+.results{background:linear-gradient(135deg,#f0f9ff 0%,#e0f2fe 100%);border-radius:12px;padding:24px;margin-top:24px;border:1px solid #bae6fd;display:none}
+.results.active{display:block;animation:fadeIn 0.4s ease}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.result-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px;margin-top:16px}
+.result-item{background:#fff;border-radius:10px;padding:16px;text-align:center;border:1px solid var(--border)}
+.result-item .label{font-size:0.85rem;color:var(--muted);margin-bottom:4px}
+.result-item .value{font-size:1.6rem;font-weight:800;color:var(--primary)}
+.disclaimer{background:#fffbeb;border:1px solid #fcd34d;border-radius:10px;padding:16px;margin-top:24px;font-size:0.9rem;color:#92400e}
+.disclaimer strong{display:block;margin-bottom:4px}
+.breadcrumb{font-size:0.85rem;color:var(--muted);margin-bottom:16px}
+.breadcrumb a{color:var(--muted)}.breadcrumb a:hover{color:var(--secondary)}
+.related-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:16px}
+.related-links a{padding:12px;background:#f8fafc;border-radius:8px;border:1px solid var(--border);text-decoration:none;color:var(--text);font-size:0.95rem;transition:background 0.2s}
+.related-links a:hover{background:#e2e8f0;text-decoration:none}
+.author-bar{font-size:0.85rem;color:var(--muted);margin-top:16px;padding-top:16px;border-top:1px solid var(--border)}
+.tool-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px;margin-top:24px}
+.tool-card{background:var(--card);border-radius:14px;padding:24px;border:1px solid var(--border);transition:transform 0.2s,box-shadow 0.2s;cursor:pointer;text-decoration:none;color:var(--text);display:block}
+.tool-card:hover{transform:translateY(-4px);box-shadow:0 12px 24px rgba(0,0,0,0.1);text-decoration:none}
+.tool-card .icon{width:48px;height:48px;background:linear-gradient(135deg,var(--secondary) 0%,var(--primary) 100%);border-radius:12px;display:flex;align-items:center;justify-content:center;color:#fff;font-size:1.4rem;margin-bottom:14px}
+.tool-card h3{font-size:1.1rem;margin-bottom:6px;color:var(--primary)}
+.tool-card p{font-size:0.9rem;color:var(--muted);line-height:1.5}
+.faq-item{border-bottom:1px solid var(--border);padding:20px 0}
+.faq-item:last-child{border-bottom:none}
+.faq-item h4{font-size:1.05rem;color:var(--primary);margin-bottom:8px;cursor:pointer;display:flex;justify-content:space-between;align-items:center}
+.faq-item p{color:var(--muted);font-size:0.95rem}
+.faq-answer{max-height:0;overflow:hidden;transition:max-height 0.3s ease}
+.faq-answer.open{max-height:500px}
+footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:40px 0 20px;margin-top:60px}
+.footer-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:32px;margin-bottom:32px}
+.footer-col h4{color:#fff;font-size:1rem;margin-bottom:12px}
+.footer-col a{display:block;color:rgba(255,255,255,0.7);margin-bottom:8px;font-size:0.9rem}
+.footer-col a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.1);padding-top:20px;text-align:center;font-size:0.85rem;color:rgba(255,255,255,0.5)}
+@media(max-width:768px){.hero h1{font-size:1.8rem}.hero p{font-size:1rem}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--primary);padding:16px;flex-direction:column;gap:12px}nav.open{display:flex}.mobile-menu-btn{display:block}.tool-grid{grid-template-columns:1fr}.result-grid{grid-template-columns:1fr}.input-row{grid-template-columns:1fr}}
+
+/* Mobile touch targets */
+.faq-item h4{padding:12px 0;min-height:44px;display:flex;align-items:center}
+.btn-outline{padding:10px 18px;min-height:44px}
+@media(max-width:768px){.btn,.btn-outline{padding:16px 24px;min-height:48px;font-size:1.05rem}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How long should I plan to stay for buying to make sense?", "acceptedAnswer": {"@type": "Answer", "text": "Generally 5-7 years. Closing costs eat up your first few years of equity. If you sell before breaking even, you lose money compared to renting."}}, {"@type": "Question", "name": "What about the tax deduction for mortgage interest?", "acceptedAnswer": {"@type": "Answer", "text": "Since the 2017 tax reform, the standard deduction is so high ($29,200 for married couples in 2026) that most homeowners don"t itemize. The mortgage interest deduction helps high earners with expensive houses, not the average buyer."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://finance.webtools3.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://finance.webtools3.com/about.html"}, {"@type": "ListItem", "position": 3, "name": "Privacy", "item": "https://finance.webtools3.com/privacy-policy.html"}]}</script>
+</head>
+<body>
+<header><div class="container header-inner"><a href="index.html" class="logo">💰 FinanceCalc Hub</a><button class="mobile-menu-btn" aria-label="Toggle navigation menu" onclick="document.querySelector('nav').classList.toggle('open')">☰</button><nav><a href="index.html">Home</a><a href="about.html">About</a><a href="privacy-policy.html">Privacy</a><a href="disclaimer.html">Disclaimer</a></nav></div></header>
+
+<div class="hero" style="padding:40px 0 35px"><div class="container"><h1>Rent vs Buy Calculator</h1><p>The oldest financial debate, settled with actual numbers. See which costs more over 5, 10, or 30 years.</p></div></div>
+<div class="container main-content">
+<div class="breadcrumb"><a href="index.html">Home</a> › Rent vs Buy</div>
+<div class="card">
+<h2>Your Situation</h2>
+<div class="input-row">
+<div class="input-group"><label>Monthly Rent ($)</label><input type="number" id="rvb-rent" value="2000" min="0" step="50"></div>
+<div class="input-group"><label>Home Price ($)</label><input type="number" id="rvb-price" value="400000" min="0" step="5000"></div>
+<div class="input-group"><label>Down Payment ($)</label><input type="number" id="rvb-down" value="80000" min="0" step="5000"></div>
+<div class="input-group"><label>Mortgage Rate (%)</label><input type="number" id="rvb-rate" value="6.5" min="0" max="20" step="0.1"></div>
+<div class="input-group"><label>Loan Term (Years)</label><input type="number" id="rvb-term" value="30" min="1" max="50" step="1"></div>
+<div class="input-group"><label>Years to Compare</label><input type="number" id="rvb-years" value="10" min="1" max="50" step="1"></div>
+<div class="input-group"><label>Annual Home Appreciation (%)</label><input type="number" id="rvb-apprec" value="3" min="0" max="20" step="0.5"></div>
+</div>
+<button class="btn" onclick="calcRVB()">Compare</button>
+<div class="results" id="rvb-results">
+<div class="result-grid">
+<div class="result-item"><div class="label">Total Renting Cost</div><div class="value" id="rvb-rent-cost">—</div></div>
+<div class="result-item"><div class="label">Total Buying Cost</div><div class="value" id="rvb-buy-cost">—</div></div>
+<div class="result-item"><div class="label">Home Equity Built</div><div class="value positive" id="rvb-equity">—</div></div>
+<div class="result-item"><div class="label">Net Winner</div><div class="value" id="rvb-winner">—</div></div>
+</div>
+</div>
+<div class="disclaimer"><strong>⚠️ Disclaimer</strong> This calculator provides estimates for educational purposes only. All results are approximate and should not be considered financial, investment, tax, or legal advice. Not financial advice.</div>
+</div>
+<div class="card">
+<h2>Hidden Costs Most People Forget</h2>
+<div style="font-size:1.05rem;line-height:1.8">
+<p><strong>Buying:</strong> Closing costs (2-5%), property tax (1-2%/year), maintenance (1-3%/year), HOA fees, insurance, and the opportunity cost of your down payment sitting in a house instead of invested.</p>
+<p><strong>Renting:</strong> Rent increases (2-4%/year), no equity, and the psychological cost of not "owning" anything. But you also get flexibility, no repair bills, and the ability to invest your down payment elsewhere.</p>
+<p>The break-even point is usually 5-7 years. If you plan to move sooner, renting often wins. If you'll stay 10+ years, buying usually wins — especially with appreciation.</p>
+</div>
+</div>
+<div class="card">
+<h2>FAQ</h2>
+<div class="faq-item"><h4>How long should I plan to stay for buying to make sense? <span>+</span></h4><div class="faq-answer"><p>Generally 5-7 years. Closing costs eat up your first few years of equity. If you sell before breaking even, you lose money compared to renting.</p></div></div>
+<div class="faq-item"><h4>What about the tax deduction for mortgage interest? <span>+</span></h4><div class="faq-answer"><p>Since the 2017 tax reform, the standard deduction is so high ($29,200 for married couples in 2026) that most homeowners don't itemize. The mortgage interest deduction helps high earners with expensive houses, not the average buyer.</p></div></div>
+</div>
+<div class="card" style="margin-top:24px"><h2>Related Calculators</h2><div class="related-links"><a href="mortgage-calculator.html">Mortgage Calculator →</a><a href="hourly-to-salary-calculator.html">Hourly to Salary →</a><a href="savings-goal-calculator.html">Savings Goal →</a></div></div>
+</div>
+<script>
+function fmt(n){return '$'+n.toLocaleString('en-US',{maximumFractionDigits:0})}
+function calcRVB(){
+  const rent=+document.getElementById('rvb-rent').value||0;
+  const price=+document.getElementById('rvb-price').value||0;
+  const down=+document.getElementById('rvb-down').value||0;
+  const rate=+document.getElementById('rvb-rate').value||0;
+  const loanTerm=+document.getElementById('rvb-term').value||30;
+  const years=+document.getElementById('rvb-years').value||0;
+  const apprec=+document.getElementById('rvb-apprec').value||0;
+
+  const loan=price-down;
+  const n=loanTerm*12;
+  const monthsCompared=years*12;
+  const r=rate/100/12;
+  let monthly=0;
+  if(r===0)monthly=loan/n;
+  else monthly=loan*(r*Math.pow(1+r,n))/(Math.pow(1+r,n)-1);
+
+  // 剩余本金 = loan * [ (1+r)^n - (1+r)^p ] / [ (1+r)^n - 1 ]
+  let remainingBalance=0;
+  if(r===0){ remainingBalance=loan*(1-monthsCompared/n); }
+  else { remainingBalance=loan*(Math.pow(1+r,n)-Math.pow(1+r,Math.min(monthsCompared,n)))/(Math.pow(1+r,n)-1); }
+  if(remainingBalance<0)remainingBalance=0;
+
+  const totalRent=rent*12*years;
+  const paymentsMade=monthly*Math.min(monthsCompared,n);
+  const maintenance=price*0.015*years;
+  const propertyTax=price*0.012*years;
+  const closingCosts=price*0.03;
+  const futureValue=price*Math.pow(1+apprec/100,years);
+  const equity=futureValue-remainingBalance;
+
+  // 买房净成本 = 已支出 - 获得的净值
+  const totalBuy=down+paymentsMade+maintenance+propertyTax+closingCosts;
+
+  document.getElementById('rvb-rent-cost').textContent=fmt(totalRent);
+  document.getElementById('rvb-buy-cost').textContent=fmt(totalBuy);
+  document.getElementById('rvb-equity').textContent=fmt(equity);
+
+  const rentNet=totalRent;
+  const buyNet=totalBuy-equity;
+  const winner=rentNet<buyNet?'Renting wins by '+fmt(buyNet-rentNet):'Buying wins by '+fmt(rentNet-buyNet);
+  document.getElementById('rvb-winner').textContent=winner;
+  document.getElementById('rvb-results').classList.add('active');
+}
+window.addEventListener('load',calcRVB);
+</script>
+<footer><div class="container"><div class="footer-grid"><div class="footer-col"><h4>Tools</h4><a href="compound-interest-calculator.html">Compound Interest</a><a href="retirement-calculator.html">Retirement</a><a href="debt-payoff-calculator.html">Debt Payoff</a><a href="mortgage-calculator.html">Mortgage</a><a href="loan-calculator.html">Loan</a><a href="hourly-to-salary-calculator.html">Hourly to Salary</a><a href="tip-calculator.html">Tip Calculator</a><a href="credit-card-payoff-calculator.html">Credit Card Payoff</a></div><div class="footer-col"><h4>More Tools</h4><a href="investment-return-calculator.html">Investment Return</a><a href="savings-goal-calculator.html">Savings Goal</a><a href="net-worth-calculator.html">Net Worth</a><a href="401k-calculator.html">401k</a><a href="rule-of-72-calculator.html">Rule of 72</a><a href="rent-vs-buy-calculator.html">Rent vs Buy</a><a href="inflation-calculator.html">Inflation</a></div><div class="footer-col"><h4>Guides</h4><a href="blog/15-vs-30-year-mortgage.html">15 vs 30 Year Mortgage</a><a href="blog/401k-limits-2026.html">401k Limits 2026</a><a href="blog/10000-dollars-20-years.html">$10K in 20 Years</a><a href="blog/credit-card-minimum-payment-trap.html">Minimum Payment Trap</a><a href="blog/debt-snowball-vs-avalanche.html">Snowball vs Avalanche</a><a href="blog/how-much-to-retire-at-65.html">Retire at 65</a><a href="blog/where-to-park-cash-2026.html">Where to Park Cash 2026</a><a href="blog/raise-vs-inflation-2026.html">Raise vs Inflation</a><a href="blog/side-hustle-tax-reality.html">Side Hustle Tax Reality</a></div>
+<div class="footer-col"><h4>Legal</h4><a href="privacy-policy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="about.html">About Us</a></div></div><div class="footer-bottom"><p>© 2026 FinanceCalc Hub. All calculations are estimates for educational purposes only. Not financial advice.</p><p style="margin-top:8px">Consult a qualified financial advisor before making important financial decisions.</p></div></div></footer>
+<script>document.querySelectorAll('.faq-item h4').forEach(h=>{h.addEventListener('click',()=>{h.nextElementSibling.classList.toggle('open')});});</script>
+</body></html>

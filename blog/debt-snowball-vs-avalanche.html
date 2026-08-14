@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
+<meta name="theme-color" content="#1e3a5f">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="Debt snowball vs avalanche with real numbers. See which method actually pays off debt faster and which one you'll actually stick with.">
 <meta name="keywords" content="debt snowball vs avalanche, debt payoff strategy, pay off debt faster">
@@ -51,7 +52,17 @@ th,td{padding:10px;border-bottom:1px solid var(--border);text-align:left}
 th{background:#f8fafc;font-weight:600;color:var(--primary)}
 footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:30px 0 20px;margin-top:40px;text-align:center;font-size:0.85rem}
 @media(max-width:600px){.article{padding:24px}.hero h1{font-size:1.5rem}}
+
+/* Mobile touch targets */
+.faq-item h4{padding:12px 0;min-height:44px;display:flex;align-items:center}
+.btn-outline{padding:10px 18px;min-height:44px}
+@media(max-width:768px){.btn,.btn-outline{padding:16px 24px;min-height:48px;font-size:1.05rem}}
+
+/* Responsive tables */
+@media(max-width:600px){table{font-size:0.85rem}th,td{padding:6px}}
 </style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I switch methods mid-way?", "acceptedAnswer": {"@type": "Answer", "text": "Absolutely. Start with snowball for the quick wins, then switch to avalanche once you have momentum. The math doesn"t care when you switch."}}, {"@type": "Question", "name": "Should I build an emergency fund first?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Build $1,000-2,000 first, then attack high-interest debt. Without a small cushion, every flat tire goes back on the credit card and undoes your progress."}}, {"@type": "Question", "name": "What about debt consolidation?", "acceptedAnswer": {"@type": "Answer", "text": "If you can consolidate multiple high-interest cards into a single loan at 8-12%, that often beats both methods. You simplify payments and cut total interest. The key is not running up new balances."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://finance.webtools3.com/index.html"}, {"@type": "ListItem", "position": 2, "name": "About", "item": "https://finance.webtools3.com/about.html"}, {"@type": "ListItem", "position": 3, "name": "Home", "item": "https://finance.webtools3.com/index.html"}]}</script>
 </head>
 <body>
 <header><div class="container"><a href="../index.html" class="logo">💰 FinanceCalc Hub</a><nav><a href="../index.html">Home</a><a href="../about.html">About</a></nav></div></header>
@@ -160,6 +171,6 @@ footer{background:var(--primary);color:rgba(255,255,255,0.8);padding:30px 0 20px
 </div>
 </div>
 </div>
-<footer><div class="container"><p>© 2026 FinanceCalc Hub. All content is for educational purposes only. Not financial advice.</p></div></footer>
+<footer><div class="container"><div class="footer-col"><h4>Guides</h4><a href="15-vs-30-year-mortgage.html">15 vs 30 Year Mortgage</a><a href="401k-limits-2026.html">401k Limits 2026</a><a href="10000-dollars-20-years.html">$10K in 20 Years</a><a href="credit-card-minimum-payment-trap.html">Minimum Payment Trap</a><a href="debt-snowball-vs-avalanche.html">Snowball vs Avalanche</a><a href="how-much-to-retire-at-65.html">Retire at 65</a><a href="where-to-park-cash-2026.html">Where to Park Cash 2026</a><a href="raise-vs-inflation-2026.html">Raise vs Inflation</a><a href="side-hustle-tax-reality.html">Side Hustle Tax Reality</a></div><p>© 2026 FinanceCalc Hub. All content is for educational purposes only. Not financial advice.</p></div></footer>
 <script>document.querySelectorAll('.faq-item h4').forEach(h=>{h.addEventListener('click',()=>{h.nextElementSibling.classList.toggle('open')});});</script>
 </body></html>
